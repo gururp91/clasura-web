@@ -1,0 +1,2975 @@
+{
+  "3351926": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:05.962Z",
+    "home": {
+      "name": "AZ Alkmaar",
+      "form": [
+        {
+          "res": "W",
+          "score": "2-4",
+          "opp": "AC Sparta Praha"
+        }
+      ],
+      "gfTot": 4,
+      "gaTot": 2,
+      "gfAvg": "4.0",
+      "gaAvg": "2.0",
+      "missing": []
+    },
+    "away": {
+      "name": "PSV",
+      "form": [
+        {
+          "res": "L",
+          "score": "5-1",
+          "opp": "Real Madrid CF"
+        },
+        {
+          "res": "L",
+          "score": "1-2",
+          "opp": "Club Brugge KV"
+        },
+        {
+          "res": "W",
+          "score": "0-1",
+          "opp": "FC Porto"
+        },
+        {
+          "res": "L",
+          "score": "1-0",
+          "opp": "Rasen Ballsport Leipzig"
+        },
+        {
+          "res": "D",
+          "score": "1-1",
+          "opp": "FC Shakhtar Donetsk"
+        }
+      ],
+      "gfTot": 4,
+      "gaTot": 9,
+      "gfAvg": "0.8",
+      "gaAvg": "1.8",
+      "missing": []
+    },
+    "league": "Hollanda Eredivisie"
+  },
+  "3351957": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:03.256Z",
+    "home": {
+      "name": "Willem II",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "away": {
+      "name": "Feyenoord",
+      "form": [
+        {
+          "res": "L",
+          "score": "0-1",
+          "opp": "FC Porto"
+        }
+      ],
+      "gfTot": 0,
+      "gaTot": 1,
+      "gfAvg": "0.0",
+      "gaAvg": "1.0",
+      "missing": []
+    },
+    "league": "Hollanda Eredivisie"
+  },
+  "3351996": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:08.418Z",
+    "home": {
+      "name": "Thun",
+      "form": [
+        {
+          "res": "D",
+          "score": "2-2",
+          "opp": "KKS Lech Poznan"
+        },
+        {
+          "res": "L",
+          "score": "7-0",
+          "opp": "KKS Lech Poznan"
+        },
+        {
+          "res": "L",
+          "score": "3-2",
+          "opp": "Vikingur Reykjavik"
+        }
+      ],
+      "gfTot": 4,
+      "gaTot": 12,
+      "gfAvg": "1.3",
+      "gaAvg": "4.0",
+      "missing": []
+    },
+    "away": {
+      "name": "Luzern",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "league": "İsviçre Süper Lig"
+  },
+  "3352029": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:06.776Z",
+    "home": {
+      "name": "Lille",
+      "form": [
+        {
+          "res": "W",
+          "score": "2-1",
+          "opp": "FC Bayern Munchen"
+        },
+        {
+          "res": "D",
+          "score": "0-0",
+          "opp": "FK Bodo Glimt"
+        },
+        {
+          "res": "L",
+          "score": "2-4",
+          "opp": "Galatasaray"
+        }
+      ],
+      "gfTot": 4,
+      "gaTot": 5,
+      "gfAvg": "1.3",
+      "gaAvg": "1.7",
+      "missing": []
+    },
+    "away": {
+      "name": "AJ Auxerre",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "league": "Fransa Ligue 1"
+  },
+  "3352061": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:05.429Z",
+    "home": {
+      "name": "Leeds United",
+      "form": [
+        {
+          "res": "L",
+          "score": "2-0",
+          "opp": "Manchester City FC"
+        },
+        {
+          "res": "W",
+          "score": "3-0",
+          "opp": "Coventry City FC"
+        }
+      ],
+      "gfTot": 3,
+      "gaTot": 2,
+      "gfAvg": "1.5",
+      "gaAvg": "1.0",
+      "missing": []
+    },
+    "away": {
+      "name": "Ipswich Town",
+      "form": [
+        {
+          "res": "L",
+          "score": "2-0",
+          "opp": "Coventry City FC"
+        },
+        {
+          "res": "D",
+          "score": "2-2",
+          "opp": "Aston Villa FC"
+        },
+        {
+          "res": "L",
+          "score": "2-0",
+          "opp": "Tottenham Hotspur FC"
+        }
+      ],
+      "gfTot": 2,
+      "gaTot": 6,
+      "gfAvg": "0.7",
+      "gaAvg": "2.0",
+      "missing": []
+    },
+    "league": "İngiltere Premier Lig"
+  },
+  "3352087": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:03.481Z",
+    "home": {
+      "name": "Freiburg",
+      "form": [
+        {
+          "res": "L",
+          "score": "0-3",
+          "opp": "Aston Villa FC"
+        },
+        {
+          "res": "W",
+          "score": "3-1",
+          "opp": "Sporting Braga"
+        },
+        {
+          "res": "L",
+          "score": "2-1",
+          "opp": "Sporting Braga"
+        },
+        {
+          "res": "W",
+          "score": "1-3",
+          "opp": "Real Club Celta de Vigo"
+        },
+        {
+          "res": "W",
+          "score": "3-0",
+          "opp": "Real Club Celta de Vigo"
+        }
+      ],
+      "gfTot": 10,
+      "gaTot": 7,
+      "gfAvg": "2.0",
+      "gaAvg": "1.4",
+      "missing": []
+    },
+    "away": {
+      "name": "Hoffenheim",
+      "form": [
+        {
+          "res": "W",
+          "score": "3-1",
+          "opp": "SK Sturm Graz"
+        },
+        {
+          "res": "D",
+          "score": "1-1",
+          "opp": "Crystal Palace FC"
+        },
+        {
+          "res": "W",
+          "score": "3-0",
+          "opp": "Olympique Lyonnais"
+        },
+        {
+          "res": "L",
+          "score": "2-3",
+          "opp": "Besiktas"
+        }
+      ],
+      "gfTot": 9,
+      "gaTot": 5,
+      "gfAvg": "2.3",
+      "gaAvg": "1.3",
+      "missing": []
+    },
+    "league": "Almanya Bundesliga"
+  },
+  "3352189": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:07.154Z",
+    "home": {
+      "name": "Paris",
+      "form": [
+        {
+          "res": "D",
+          "score": "2-2",
+          "opp": "AS Roma"
+        },
+        {
+          "res": "W",
+          "score": "0-6",
+          "opp": "Villarreal CF"
+        },
+        {
+          "res": "W",
+          "score": "4-2",
+          "opp": "FC Barcelona"
+        },
+        {
+          "res": "W",
+          "score": "2-4",
+          "opp": "Manchester City FC"
+        }
+      ],
+      "gfTot": 16,
+      "gaTot": 6,
+      "gfAvg": "4.0",
+      "gaAvg": "1.5",
+      "missing": []
+    },
+    "away": {
+      "name": "Le Mans",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "league": "Fransa Ligue 1"
+  },
+  "3352208": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:08.752Z",
+    "home": {
+      "name": "Zürih",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "away": {
+      "name": "Lugano",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "league": "İsviçre Süper Lig"
+  },
+  "3352244": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:07.850Z",
+    "home": {
+      "name": "Sparta Rotterdam",
+      "form": [
+        {
+          "res": "L",
+          "score": "2-1",
+          "opp": "Larne FC"
+        },
+        {
+          "res": "L",
+          "score": "0-1",
+          "opp": "Larne FC"
+        }
+      ],
+      "gfTot": 1,
+      "gaTot": 3,
+      "gfAvg": "0.5",
+      "gaAvg": "1.5",
+      "missing": []
+    },
+    "away": {
+      "name": "NEC Nijmegen",
+      "form": [
+        {
+          "res": "W",
+          "score": "3-1",
+          "opp": "Stade Rennais FC"
+        },
+        {
+          "res": "W",
+          "score": "3-1",
+          "opp": "AC Omonia Nicosia"
+        },
+        {
+          "res": "W",
+          "score": "2-4",
+          "opp": "GNK Dinamo Zagreb"
+        },
+        {
+          "res": "D",
+          "score": "1-1",
+          "opp": "PFC Levski Sofia"
+        }
+      ],
+      "gfTot": 11,
+      "gaTot": 5,
+      "gfAvg": "2.8",
+      "gaAvg": "1.3",
+      "missing": []
+    },
+    "league": "Hollanda Eredivisie"
+  },
+  "3352289": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:02.851Z",
+    "home": {
+      "name": "Nottingham Forest",
+      "form": [
+        {
+          "res": "D",
+          "score": "1-1",
+          "opp": "Hull City AFC"
+        },
+        {
+          "res": "W",
+          "score": "3-2",
+          "opp": "Chelsea FC"
+        },
+        {
+          "res": "L",
+          "score": "2-0",
+          "opp": "AFC Bournemouth"
+        },
+        {
+          "res": "W",
+          "score": "3-1",
+          "opp": "Manchester City FC"
+        },
+        {
+          "res": "L",
+          "score": "2-0",
+          "opp": "Brentford FC"
+        }
+      ],
+      "gfTot": 7,
+      "gaTot": 8,
+      "gfAvg": "1.4",
+      "gaAvg": "1.6",
+      "missing": []
+    },
+    "away": {
+      "name": "Brighton",
+      "form": [
+        {
+          "res": "D",
+          "score": "0-0",
+          "opp": "AFC Bournemouth"
+        },
+        {
+          "res": "L",
+          "score": "0-1",
+          "opp": "Newcastle United FC"
+        },
+        {
+          "res": "L",
+          "score": "2-0",
+          "opp": "Hull City AFC"
+        }
+      ],
+      "gfTot": 0,
+      "gaTot": 3,
+      "gfAvg": "0.0",
+      "gaAvg": "1.0",
+      "missing": []
+    },
+    "league": "İngiltere Premier Lig"
+  },
+  "3352392": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:08.039Z",
+    "home": {
+      "name": "Leipzig",
+      "form": [
+        {
+          "res": "W",
+          "score": "3-1",
+          "opp": "Racing Club de Lens"
+        },
+        {
+          "res": "L",
+          "score": "2-3",
+          "opp": "Manchester City FC"
+        },
+        {
+          "res": "L",
+          "score": "4-1",
+          "opp": "Real Madrid CF"
+        },
+        {
+          "res": "W",
+          "score": "1-0",
+          "opp": "PSV Eindhoven"
+        }
+      ],
+      "gfTot": 7,
+      "gaTot": 8,
+      "gfAvg": "1.8",
+      "gaAvg": "2.0",
+      "missing": []
+    },
+    "away": {
+      "name": "Mainz",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "league": "Almanya Bundesliga"
+  },
+  "3352483": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:04.449Z",
+    "home": {
+      "name": "Başakşehir",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "away": {
+      "name": "Fenerbahçe",
+      "form": [
+        {
+          "res": "W",
+          "score": "0-1",
+          "opp": "FC Shakhtar Donetsk"
+        }
+      ],
+      "gfTot": 1,
+      "gaTot": 0,
+      "gfAvg": "1.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "league": "Türkiye Süper Lig"
+  },
+  "3352491": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:04.878Z",
+    "home": {
+      "name": "Monaco",
+      "form": [
+        {
+          "res": "D",
+          "score": "2-2",
+          "opp": "Paris Saint Germain FC"
+        },
+        {
+          "res": "L",
+          "score": "2-3",
+          "opp": "Paris Saint Germain FC"
+        },
+        {
+          "res": "D",
+          "score": "0-0",
+          "opp": "Juventus FC"
+        },
+        {
+          "res": "D",
+          "score": "0-0",
+          "opp": "Juventus FC"
+        }
+      ],
+      "gfTot": 4,
+      "gaTot": 5,
+      "gfAvg": "1.0",
+      "gaAvg": "1.3",
+      "missing": []
+    },
+    "away": {
+      "name": "Angers",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "league": "Fransa Ligue 1"
+  },
+  "3352498": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:07.296Z",
+    "home": {
+      "name": "Bournemouth",
+      "form": [
+        {
+          "res": "D",
+          "score": "0-0",
+          "opp": "Brighton Hove Albion FC"
+        },
+        {
+          "res": "W",
+          "score": "1-2",
+          "opp": "Fulham FC"
+        }
+      ],
+      "gfTot": 2,
+      "gaTot": 1,
+      "gfAvg": "1.0",
+      "gaAvg": "0.5",
+      "missing": []
+    },
+    "away": {
+      "name": "Hull City",
+      "form": [
+        {
+          "res": "D",
+          "score": "1-1",
+          "opp": "Nottingham Forest FC"
+        },
+        {
+          "res": "W",
+          "score": "2-3",
+          "opp": "Crystal Palace FC"
+        },
+        {
+          "res": "W",
+          "score": "2-0",
+          "opp": "Brighton Hove Albion FC"
+        },
+        {
+          "res": "L",
+          "score": "1-0",
+          "opp": "Arsenal FC"
+        }
+      ],
+      "gfTot": 6,
+      "gaTot": 4,
+      "gfAvg": "1.5",
+      "gaAvg": "1.0",
+      "missing": []
+    },
+    "league": "İngiltere Premier Lig"
+  },
+  "3352662": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:04.089Z",
+    "home": {
+      "name": "Frosinone",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "away": {
+      "name": "Inter",
+      "form": [
+        {
+          "res": "W",
+          "score": "2-0",
+          "opp": "VfB Stuttgart 1893"
+        },
+        {
+          "res": "W",
+          "score": "0-3",
+          "opp": "Feyenoord Rotterdam"
+        }
+      ],
+      "gfTot": 5,
+      "gaTot": 0,
+      "gfAvg": "2.5",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "league": "İtalya Serie A"
+  },
+  "3352680": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:03.701Z",
+    "home": {
+      "name": "Union Berlin",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "away": {
+      "name": "Hamburg",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "league": "Almanya Bundesliga"
+  },
+  "3352838": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:06.967Z",
+    "home": {
+      "name": "RC Lens",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "away": {
+      "name": "Le Havre",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "league": "Fransa Ligue 1"
+  },
+  "3353006": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:07.666Z",
+    "home": {
+      "name": "Vaduz",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "away": {
+      "name": "Young Boys",
+      "form": [
+        {
+          "res": "L",
+          "score": "3-2",
+          "opp": "VfB Stuttgart 1893"
+        }
+      ],
+      "gfTot": 2,
+      "gaTot": 3,
+      "gfAvg": "2.0",
+      "gaAvg": "3.0",
+      "missing": []
+    },
+    "league": "İsviçre Süper Lig"
+  },
+  "3353045": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:05.234Z",
+    "home": {
+      "name": "B. Leverkusen",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "away": {
+      "name": "Monchengladbach",
+      "form": [
+        {
+          "res": "W",
+          "score": "2-4",
+          "opp": "Olympiakos CFP"
+        },
+        {
+          "res": "L",
+          "score": "0-2",
+          "opp": "Ferencvarosi TC"
+        }
+      ],
+      "gfTot": 4,
+      "gaTot": 4,
+      "gfAvg": "2.0",
+      "gaAvg": "2.0",
+      "missing": []
+    },
+    "league": "Almanya Bundesliga"
+  },
+  "3353075": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:06.415Z",
+    "home": {
+      "name": "Brentford",
+      "form": [
+        {
+          "res": "D",
+          "score": "1-1",
+          "opp": "Arsenal FC"
+        },
+        {
+          "res": "W",
+          "score": "0-4",
+          "opp": "Manchester United FC"
+        },
+        {
+          "res": "W",
+          "score": "4-0",
+          "opp": "Everton FC"
+        }
+      ],
+      "gfTot": 9,
+      "gaTot": 1,
+      "gfAvg": "3.0",
+      "gaAvg": "0.3",
+      "missing": []
+    },
+    "away": {
+      "name": "Manchester City",
+      "form": [
+        {
+          "res": "W",
+          "score": "2-0",
+          "opp": "Leeds United FC"
+        },
+        {
+          "res": "D",
+          "score": "2-2",
+          "opp": "Arsenal FC"
+        },
+        {
+          "res": "D",
+          "score": "2-2",
+          "opp": "SSC Napoli"
+        },
+        {
+          "res": "D",
+          "score": "1-1",
+          "opp": "Fulham FC"
+        },
+        {
+          "res": "L",
+          "score": "3-1",
+          "opp": "Nottingham Forest FC"
+        }
+      ],
+      "gfTot": 8,
+      "gaTot": 8,
+      "gfAvg": "1.6",
+      "gaAvg": "1.6",
+      "missing": []
+    },
+    "league": "İngiltere Premier Lig"
+  },
+  "3353359": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:04.777Z",
+    "home": {
+      "name": "Aston Villa",
+      "form": [
+        {
+          "res": "W",
+          "score": "2-1",
+          "opp": "Everton FC"
+        }
+      ],
+      "gfTot": 2,
+      "gaTot": 1,
+      "gfAvg": "2.0",
+      "gaAvg": "1.0",
+      "missing": []
+    },
+    "away": {
+      "name": "Crystal Palace",
+      "form": [
+        {
+          "res": "W",
+          "score": "2-4",
+          "opp": "Olympiakos CFP"
+        },
+        {
+          "res": "L",
+          "score": "0-2",
+          "opp": "Ferencvarosi TC"
+        }
+      ],
+      "gfTot": 4,
+      "gaTot": 4,
+      "gfAvg": "2.0",
+      "gaAvg": "2.0",
+      "missing": []
+    },
+    "league": "İngiltere Premier Lig"
+  },
+  "3353362": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:06.110Z",
+    "home": {
+      "name": "Manchester United",
+      "form": [
+        {
+          "res": "L",
+          "score": "2-1",
+          "opp": "Newcastle United FC"
+        },
+        {
+          "res": "L",
+          "score": "0-4",
+          "opp": "Brentford FC"
+        },
+        {
+          "res": "D",
+          "score": "2-2",
+          "opp": "Sporting Clube de Portugal"
+        }
+      ],
+      "gfTot": 3,
+      "gaTot": 8,
+      "gfAvg": "1.0",
+      "gaAvg": "2.7",
+      "missing": []
+    },
+    "away": {
+      "name": "Coventry",
+      "form": [
+        {
+          "res": "W",
+          "score": "2-0",
+          "opp": "Ipswich Town FC"
+        },
+        {
+          "res": "L",
+          "score": "3-0",
+          "opp": "Leeds United FC"
+        },
+        {
+          "res": "W",
+          "score": "3-2",
+          "opp": "Crystal Palace FC"
+        }
+      ],
+      "gfTot": 5,
+      "gaTot": 5,
+      "gfAvg": "1.7",
+      "gaAvg": "1.7",
+      "missing": []
+    },
+    "league": "İngiltere Premier Lig"
+  },
+  "3353503": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:06.623Z",
+    "home": {
+      "name": "Eintracht Frankfurt",
+      "form": [
+        {
+          "res": "W",
+          "score": "2-4",
+          "opp": "Olympiakos CFP"
+        },
+        {
+          "res": "L",
+          "score": "0-2",
+          "opp": "Ferencvarosi TC"
+        }
+      ],
+      "gfTot": 4,
+      "gaTot": 4,
+      "gfAvg": "2.0",
+      "gaAvg": "2.0",
+      "missing": []
+    },
+    "away": {
+      "name": "Werder Bremen",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "league": "Almanya Bundesliga"
+  },
+  "3353520": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:05.809Z",
+    "home": {
+      "name": "Fortuna Sittard",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "away": {
+      "name": "Zwolle",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "league": "Hollanda Eredivisie"
+  },
+  "3353712": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:07.483Z",
+    "home": {
+      "name": "Augsburg",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "away": {
+      "name": "Köln",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "league": "Almanya Bundesliga"
+  },
+  "3353720": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:03.926Z",
+    "home": {
+      "name": "Strasbourg",
+      "form": [
+        {
+          "res": "D",
+          "score": "2-2",
+          "opp": "Paris Saint Germain FC"
+        },
+        {
+          "res": "L",
+          "score": "2-3",
+          "opp": "Paris Saint Germain FC"
+        },
+        {
+          "res": "D",
+          "score": "0-0",
+          "opp": "Juventus FC"
+        },
+        {
+          "res": "D",
+          "score": "0-0",
+          "opp": "Juventus FC"
+        }
+      ],
+      "gfTot": 4,
+      "gaTot": 5,
+      "gfAvg": "1.0",
+      "gaAvg": "1.3",
+      "missing": []
+    },
+    "away": {
+      "name": "Lorient",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "league": "Fransa Ligue 1"
+  },
+  "3353776": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:02.676Z",
+    "home": {
+      "name": "Napoli",
+      "form": [
+        {
+          "res": "D",
+          "score": "2-2",
+          "opp": "Manchester City FC"
+        },
+        {
+          "res": "L",
+          "score": "4-1",
+          "opp": "FC Porto"
+        },
+        {
+          "res": "W",
+          "score": "4-3",
+          "opp": "FK Bodo Glimt"
+        },
+        {
+          "res": "L",
+          "score": "3-1",
+          "opp": "Villarreal CF"
+        },
+        {
+          "res": "L",
+          "score": "0-1",
+          "opp": "Arsenal FC"
+        }
+      ],
+      "gfTot": 8,
+      "gaTot": 13,
+      "gfAvg": "1.6",
+      "gaAvg": "2.6",
+      "missing": []
+    },
+    "away": {
+      "name": "Lecce",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "league": "İtalya Serie A"
+  },
+  "3353789": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:08.226Z",
+    "home": {
+      "name": "AGF Aarhus",
+      "form": [
+        {
+          "res": "L",
+          "score": "1-3",
+          "opp": "SL Benfica"
+        },
+        {
+          "res": "L",
+          "score": "3-1",
+          "opp": "SL Benfica"
+        }
+      ],
+      "gfTot": 2,
+      "gaTot": 6,
+      "gfAvg": "1.0",
+      "gaAvg": "3.0",
+      "missing": []
+    },
+    "away": {
+      "name": "Randers",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "league": "Danimarka Süper Lig"
+  },
+  "3355523": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:03.034Z",
+    "home": {
+      "name": "Santa Clara",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "away": {
+      "name": "Porto",
+      "form": [
+        {
+          "res": "W",
+          "score": "0-1",
+          "opp": "Feyenoord Rotterdam"
+        },
+        {
+          "res": "W",
+          "score": "4-1",
+          "opp": "SSC Napoli"
+        },
+        {
+          "res": "L",
+          "score": "0-1",
+          "opp": "PSV Eindhoven"
+        },
+        {
+          "res": "L",
+          "score": "3-2",
+          "opp": "Real Betis Balompie"
+        },
+        {
+          "res": "L",
+          "score": "0-2",
+          "opp": "Manchester City FC"
+        }
+      ],
+      "gfTot": 7,
+      "gaTot": 7,
+      "gfAvg": "1.4",
+      "gaAvg": "1.4",
+      "missing": []
+    },
+    "league": "Portekiz Premier Lig"
+  },
+  "3355945": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:04.634Z",
+    "home": {
+      "name": "İstanbulspor",
+      "form": [
+        {
+          "res": "L",
+          "score": "2-1",
+          "opp": "Larne FC"
+        },
+        {
+          "res": "L",
+          "score": "0-1",
+          "opp": "Larne FC"
+        }
+      ],
+      "gfTot": 1,
+      "gaTot": 3,
+      "gfAvg": "0.5",
+      "gaAvg": "1.5",
+      "missing": []
+    },
+    "away": {
+      "name": "Ümraniyespor",
+      "form": [
+        {
+          "res": "L",
+          "score": "2-1",
+          "opp": "Larne FC"
+        },
+        {
+          "res": "L",
+          "score": "0-1",
+          "opp": "Larne FC"
+        }
+      ],
+      "gfTot": 1,
+      "gaTot": 3,
+      "gfAvg": "0.5",
+      "gaAvg": "1.5",
+      "missing": []
+    },
+    "league": "Türkiye 1. Lig"
+  },
+  "3355980": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:04.285Z",
+    "home": {
+      "name": "Braga",
+      "form": [
+        {
+          "res": "L",
+          "score": "3-1",
+          "opp": "SC Freiburg"
+        },
+        {
+          "res": "W",
+          "score": "2-1",
+          "opp": "SC Freiburg"
+        }
+      ],
+      "gfTot": 3,
+      "gaTot": 4,
+      "gfAvg": "1.5",
+      "gaAvg": "2.0",
+      "missing": []
+    },
+    "away": {
+      "name": "FC Arouca",
+      "form": [
+        {
+          "res": "D",
+          "score": "1-1",
+          "opp": "Valencia CF"
+        },
+        {
+          "res": "W",
+          "score": "1-0",
+          "opp": "Malaga CF"
+        },
+        {
+          "res": "D",
+          "score": "1-1",
+          "opp": "Athletic Club Bilbao"
+        },
+        {
+          "res": "L",
+          "score": "2-1",
+          "opp": "Real Club Deportivo de La Coruna"
+        },
+        {
+          "res": "L",
+          "score": "2-0",
+          "opp": "Sevilla FC"
+        }
+      ],
+      "gfTot": 4,
+      "gaTot": 6,
+      "gfAvg": "0.8",
+      "gaAvg": "1.2",
+      "missing": []
+    },
+    "league": "Portekiz Premier Lig"
+  },
+  "3356639": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:06.269Z",
+    "home": {
+      "name": "N. Madeira",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "away": {
+      "name": "Benfica",
+      "form": [
+        {
+          "res": "L",
+          "score": "4-0",
+          "opp": "FC Viktoria Plzen"
+        },
+        {
+          "res": "W",
+          "score": "3-1",
+          "opp": "KKS Lech Poznan"
+        },
+        {
+          "res": "W",
+          "score": "1-4",
+          "opp": "AC Omonia Nicosia"
+        },
+        {
+          "res": "W",
+          "score": "4-1",
+          "opp": "Celtic FC"
+        }
+      ],
+      "gfTot": 11,
+      "gaTot": 7,
+      "gfAvg": "2.8",
+      "gaAvg": "1.8",
+      "missing": []
+    },
+    "league": "Portekiz Premier Lig"
+  },
+  "3356776": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:05.030Z",
+    "home": {
+      "name": "Villarreal",
+      "form": [
+        {
+          "res": "W",
+          "score": "1-2",
+          "opp": "Real Club Celta de Vigo"
+        },
+        {
+          "res": "W",
+          "score": "0-1",
+          "opp": "SK Slavia Praha"
+        },
+        {
+          "res": "L",
+          "score": "3-2",
+          "opp": "FC Barcelona"
+        }
+      ],
+      "gfTot": 5,
+      "gaTot": 4,
+      "gfAvg": "1.7",
+      "gaAvg": "1.3",
+      "missing": []
+    },
+    "away": {
+      "name": "Real Sociedad",
+      "form": [
+        {
+          "res": "L",
+          "score": "0-1",
+          "opp": "Rayo Vallecano"
+        },
+        {
+          "res": "W",
+          "score": "0-2",
+          "opp": "SK Slovan Bratislava"
+        },
+        {
+          "res": "D",
+          "score": "1-1",
+          "opp": "Sevilla FC"
+        },
+        {
+          "res": "W",
+          "score": "0-2",
+          "opp": "Elche CF"
+        }
+      ],
+      "gfTot": 5,
+      "gaTot": 2,
+      "gfAvg": "1.3",
+      "gaAvg": "0.5",
+      "missing": []
+    },
+    "league": "İspanya La Liga"
+  },
+  "3356966": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:12.172Z",
+    "home": {
+      "name": "Santander",
+      "form": [
+        {
+          "res": "W",
+          "score": "1-3",
+          "opp": "Levante UD"
+        },
+        {
+          "res": "W",
+          "score": "3-2",
+          "opp": "Real Sociedad de Futbol"
+        },
+        {
+          "res": "W",
+          "score": "1-2",
+          "opp": "Malaga CF"
+        },
+        {
+          "res": "L",
+          "score": "0-3",
+          "opp": "Real Madrid CF"
+        },
+        {
+          "res": "W",
+          "score": "2-1",
+          "opp": "Reial Club Deportiu Espanyol"
+        }
+      ],
+      "gfTot": 10,
+      "gaTot": 8,
+      "gfAvg": "2.0",
+      "gaAvg": "1.6",
+      "missing": []
+    },
+    "away": {
+      "name": "Deportivo La Coruna",
+      "form": [
+        {
+          "res": "D",
+          "score": "2-2",
+          "opp": "Reial Club Deportiu Espanyol"
+        },
+        {
+          "res": "W",
+          "score": "1-2",
+          "opp": "Real Madrid CF"
+        },
+        {
+          "res": "W",
+          "score": "3-1",
+          "opp": "Real Club Deportivo de La Coruna"
+        },
+        {
+          "res": "D",
+          "score": "0-0",
+          "opp": "Sevilla FC"
+        },
+        {
+          "res": "L",
+          "score": "6-1",
+          "opp": "FC Barcelona"
+        }
+      ],
+      "gfTot": 8,
+      "gaTot": 10,
+      "gfAvg": "1.6",
+      "gaAvg": "2.0",
+      "missing": []
+    },
+    "league": "İspanya La Liga"
+  },
+  "3357058": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:05.622Z",
+    "home": {
+      "name": "Vallecano",
+      "form": [
+        {
+          "res": "D",
+          "score": "1-1",
+          "opp": "Valencia CF"
+        },
+        {
+          "res": "W",
+          "score": "1-0",
+          "opp": "Malaga CF"
+        },
+        {
+          "res": "D",
+          "score": "1-1",
+          "opp": "Athletic Club Bilbao"
+        },
+        {
+          "res": "L",
+          "score": "2-1",
+          "opp": "Real Club Deportivo de La Coruna"
+        },
+        {
+          "res": "L",
+          "score": "2-0",
+          "opp": "Sevilla FC"
+        }
+      ],
+      "gfTot": 4,
+      "gaTot": 6,
+      "gfAvg": "0.8",
+      "gaAvg": "1.2",
+      "missing": []
+    },
+    "away": {
+      "name": "Levante",
+      "form": [
+        {
+          "res": "L",
+          "score": "1-3",
+          "opp": "Real Racing Club de Santander"
+        },
+        {
+          "res": "D",
+          "score": "1-1",
+          "opp": "Elche CF"
+        },
+        {
+          "res": "D",
+          "score": "0-0",
+          "opp": "Real Club Celta de Vigo"
+        }
+      ],
+      "gfTot": 2,
+      "gaTot": 4,
+      "gfAvg": "0.7",
+      "gaAvg": "1.3",
+      "missing": []
+    },
+    "league": "İspanya La Liga"
+  },
+  "3357103": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:08.565Z",
+    "home": {
+      "name": "Barcelona",
+      "form": [
+        {
+          "res": "W",
+          "score": "2-1",
+          "opp": "Club Atletico de Madrid"
+        },
+        {
+          "res": "W",
+          "score": "1-5",
+          "opp": "Real Club Deportivo de La Coruna"
+        },
+        {
+          "res": "W",
+          "score": "1-4",
+          "opp": "Sabah FK"
+        }
+      ],
+      "gfTot": 11,
+      "gaTot": 3,
+      "gfAvg": "3.7",
+      "gaAvg": "1.0",
+      "missing": []
+    },
+    "away": {
+      "name": "Celta Vigo",
+      "form": [
+        {
+          "res": "D",
+          "score": "0-0",
+          "opp": "Sporting Braga"
+        },
+        {
+          "res": "L",
+          "score": "3-1",
+          "opp": "OGC Nice Cote dAzur"
+        },
+        {
+          "res": "L",
+          "score": "2-1",
+          "opp": "Olympique Lyonnais"
+        }
+      ],
+      "gfTot": 2,
+      "gaTot": 5,
+      "gfAvg": "0.7",
+      "gaAvg": "1.7",
+      "missing": []
+    },
+    "league": "İspanya La Liga"
+  },
+  "3446587": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:11.699Z",
+    "home": {
+      "name": "Vendsyssel FF",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "away": {
+      "name": "Aalborg BK",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "league": "Danimarka 1.Lig"
+  },
+  "3446588": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:10.707Z",
+    "home": {
+      "name": "AGF Aarhus",
+      "form": [
+        {
+          "res": "L",
+          "score": "1-3",
+          "opp": "SL Benfica"
+        },
+        {
+          "res": "L",
+          "score": "3-1",
+          "opp": "SL Benfica"
+        }
+      ],
+      "gfTot": 2,
+      "gaTot": 6,
+      "gfAvg": "1.0",
+      "gaAvg": "3.0",
+      "missing": []
+    },
+    "away": {
+      "name": "Randers FC",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "league": "Danimarka Süper Lig"
+  },
+  "3446601": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:11.797Z",
+    "home": {
+      "name": "Chelsea",
+      "form": [
+        {
+          "res": "L",
+          "score": "1-2",
+          "opp": "Stoke City FC"
+        }
+      ],
+      "gfTot": 1,
+      "gaTot": 2,
+      "gfAvg": "1.0",
+      "gaAvg": "2.0",
+      "missing": []
+    },
+    "away": {
+      "name": "Liverpool",
+      "form": [
+        {
+          "res": "W",
+          "score": "2-1",
+          "opp": "Sunderland AFC"
+        },
+        {
+          "res": "D",
+          "score": "1-1",
+          "opp": "Everton FC"
+        },
+        {
+          "res": "W",
+          "score": "0-3",
+          "opp": "Club Brugge KV"
+        },
+        {
+          "res": "W",
+          "score": "4-0",
+          "opp": "Manchester United FC"
+        }
+      ],
+      "gfTot": 10,
+      "gaTot": 2,
+      "gfAvg": "2.5",
+      "gaAvg": "0.5",
+      "missing": []
+    },
+    "league": "İngiltere Premier Lig"
+  },
+  "3446617": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:11.511Z",
+    "home": {
+      "name": "Bournemouth",
+      "form": [
+        {
+          "res": "D",
+          "score": "0-0",
+          "opp": "Brighton Hove Albion FC"
+        },
+        {
+          "res": "W",
+          "score": "1-2",
+          "opp": "Fulham FC"
+        }
+      ],
+      "gfTot": 2,
+      "gaTot": 1,
+      "gfAvg": "1.0",
+      "gaAvg": "0.5",
+      "missing": []
+    },
+    "away": {
+      "name": "Hull City",
+      "form": [
+        {
+          "res": "D",
+          "score": "1-1",
+          "opp": "Nottingham Forest FC"
+        },
+        {
+          "res": "W",
+          "score": "2-3",
+          "opp": "Crystal Palace FC"
+        },
+        {
+          "res": "W",
+          "score": "2-0",
+          "opp": "Brighton Hove Albion FC"
+        },
+        {
+          "res": "L",
+          "score": "1-0",
+          "opp": "Arsenal FC"
+        }
+      ],
+      "gfTot": 6,
+      "gaTot": 4,
+      "gfAvg": "1.5",
+      "gaAvg": "1.0",
+      "missing": []
+    },
+    "league": "İngiltere Premier Lig"
+  },
+  "3446618": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:11.315Z",
+    "home": {
+      "name": "Aston Villa",
+      "form": [
+        {
+          "res": "W",
+          "score": "2-1",
+          "opp": "Everton FC"
+        }
+      ],
+      "gfTot": 2,
+      "gaTot": 1,
+      "gfAvg": "2.0",
+      "gaAvg": "1.0",
+      "missing": []
+    },
+    "away": {
+      "name": "Crystal Palace",
+      "form": [
+        {
+          "res": "W",
+          "score": "2-4",
+          "opp": "Olympiakos CFP"
+        },
+        {
+          "res": "L",
+          "score": "0-2",
+          "opp": "Ferencvarosi TC"
+        }
+      ],
+      "gfTot": 4,
+      "gaTot": 4,
+      "gfAvg": "2.0",
+      "gaAvg": "2.0",
+      "missing": []
+    },
+    "league": "İngiltere Premier Lig"
+  },
+  "3446619": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:11.220Z",
+    "home": {
+      "name": "Leeds United",
+      "form": [
+        {
+          "res": "L",
+          "score": "2-0",
+          "opp": "Manchester City FC"
+        },
+        {
+          "res": "W",
+          "score": "3-0",
+          "opp": "Coventry City FC"
+        }
+      ],
+      "gfTot": 3,
+      "gaTot": 2,
+      "gfAvg": "1.5",
+      "gaAvg": "1.0",
+      "missing": []
+    },
+    "away": {
+      "name": "Ipswich Town",
+      "form": [
+        {
+          "res": "L",
+          "score": "2-0",
+          "opp": "Coventry City FC"
+        },
+        {
+          "res": "D",
+          "score": "2-2",
+          "opp": "Aston Villa FC"
+        },
+        {
+          "res": "L",
+          "score": "2-0",
+          "opp": "Tottenham Hotspur FC"
+        }
+      ],
+      "gfTot": 2,
+      "gaTot": 6,
+      "gfAvg": "0.7",
+      "gaAvg": "2.0",
+      "missing": []
+    },
+    "league": "İngiltere Premier Lig"
+  },
+  "3446620": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:11.416Z",
+    "home": {
+      "name": "Manchester United",
+      "form": [
+        {
+          "res": "L",
+          "score": "2-1",
+          "opp": "Newcastle United FC"
+        },
+        {
+          "res": "L",
+          "score": "0-4",
+          "opp": "Brentford FC"
+        },
+        {
+          "res": "D",
+          "score": "2-2",
+          "opp": "Sporting Clube de Portugal"
+        }
+      ],
+      "gfTot": 3,
+      "gaTot": 8,
+      "gfAvg": "1.0",
+      "gaAvg": "2.7",
+      "missing": []
+    },
+    "away": {
+      "name": "Coventry",
+      "form": [
+        {
+          "res": "W",
+          "score": "2-0",
+          "opp": "Ipswich Town FC"
+        },
+        {
+          "res": "L",
+          "score": "3-0",
+          "opp": "Leeds United FC"
+        },
+        {
+          "res": "W",
+          "score": "3-2",
+          "opp": "Crystal Palace FC"
+        }
+      ],
+      "gfTot": 5,
+      "gaTot": 5,
+      "gfAvg": "1.7",
+      "gaAvg": "1.7",
+      "missing": []
+    },
+    "league": "İngiltere Premier Lig"
+  },
+  "3446621": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:10.188Z",
+    "home": {
+      "name": "Nottingham Forest",
+      "form": [
+        {
+          "res": "D",
+          "score": "1-1",
+          "opp": "Hull City AFC"
+        },
+        {
+          "res": "W",
+          "score": "3-2",
+          "opp": "Chelsea FC"
+        },
+        {
+          "res": "L",
+          "score": "2-0",
+          "opp": "AFC Bournemouth"
+        },
+        {
+          "res": "W",
+          "score": "3-1",
+          "opp": "Manchester City FC"
+        },
+        {
+          "res": "L",
+          "score": "2-0",
+          "opp": "Brentford FC"
+        }
+      ],
+      "gfTot": 7,
+      "gaTot": 8,
+      "gfAvg": "1.4",
+      "gaAvg": "1.6",
+      "missing": []
+    },
+    "away": {
+      "name": "Brighton & Hove Albion",
+      "form": [
+        {
+          "res": "D",
+          "score": "0-0",
+          "opp": "AFC Bournemouth"
+        },
+        {
+          "res": "L",
+          "score": "0-1",
+          "opp": "Newcastle United FC"
+        },
+        {
+          "res": "L",
+          "score": "2-0",
+          "opp": "Hull City AFC"
+        }
+      ],
+      "gfTot": 0,
+      "gaTot": 3,
+      "gfAvg": "0.0",
+      "gaAvg": "1.0",
+      "missing": []
+    },
+    "league": "İngiltere Premier Lig"
+  },
+  "3446622": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:09.003Z",
+    "home": {
+      "name": "Brentford",
+      "form": [
+        {
+          "res": "D",
+          "score": "1-1",
+          "opp": "Arsenal FC"
+        },
+        {
+          "res": "W",
+          "score": "0-4",
+          "opp": "Manchester United FC"
+        },
+        {
+          "res": "W",
+          "score": "4-0",
+          "opp": "Everton FC"
+        }
+      ],
+      "gfTot": 9,
+      "gaTot": 1,
+      "gfAvg": "3.0",
+      "gaAvg": "0.3",
+      "missing": []
+    },
+    "away": {
+      "name": "Manchester City",
+      "form": [
+        {
+          "res": "W",
+          "score": "2-0",
+          "opp": "Leeds United FC"
+        },
+        {
+          "res": "D",
+          "score": "2-2",
+          "opp": "Arsenal FC"
+        },
+        {
+          "res": "D",
+          "score": "2-2",
+          "opp": "SSC Napoli"
+        },
+        {
+          "res": "D",
+          "score": "1-1",
+          "opp": "Fulham FC"
+        },
+        {
+          "res": "L",
+          "score": "3-1",
+          "opp": "Nottingham Forest FC"
+        }
+      ],
+      "gfTot": 8,
+      "gaTot": 8,
+      "gfAvg": "1.6",
+      "gaAvg": "1.6",
+      "missing": []
+    },
+    "league": "İngiltere Premier Lig"
+  },
+  "3446628": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:10.612Z",
+    "home": {
+      "name": "Lille",
+      "form": [
+        {
+          "res": "W",
+          "score": "2-1",
+          "opp": "FC Bayern Munchen"
+        },
+        {
+          "res": "D",
+          "score": "0-0",
+          "opp": "FK Bodo Glimt"
+        },
+        {
+          "res": "L",
+          "score": "2-4",
+          "opp": "Galatasaray"
+        }
+      ],
+      "gfTot": 4,
+      "gaTot": 5,
+      "gfAvg": "1.3",
+      "gaAvg": "1.7",
+      "missing": []
+    },
+    "away": {
+      "name": "AJ Auxerre",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "league": "Fransa Ligue 1"
+  },
+  "3446629": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:09.654Z",
+    "home": {
+      "name": "Monaco",
+      "form": [
+        {
+          "res": "D",
+          "score": "2-2",
+          "opp": "Paris Saint Germain FC"
+        },
+        {
+          "res": "L",
+          "score": "2-3",
+          "opp": "Paris Saint Germain FC"
+        },
+        {
+          "res": "D",
+          "score": "0-0",
+          "opp": "Juventus FC"
+        },
+        {
+          "res": "D",
+          "score": "0-0",
+          "opp": "Juventus FC"
+        }
+      ],
+      "gfTot": 4,
+      "gaTot": 5,
+      "gfAvg": "1.0",
+      "gaAvg": "1.3",
+      "missing": []
+    },
+    "away": {
+      "name": "Angers SCO",
+      "form": [
+        {
+          "res": "D",
+          "score": "1-1",
+          "opp": "Fenerbahce"
+        },
+        {
+          "res": "L",
+          "score": "4-1",
+          "opp": "GNK Dinamo Zagreb"
+        },
+        {
+          "res": "W",
+          "score": "4-3",
+          "opp": "Feyenoord Rotterdam"
+        }
+      ],
+      "gfTot": 6,
+      "gaTot": 8,
+      "gfAvg": "2.0",
+      "gaAvg": "2.7",
+      "missing": []
+    },
+    "league": "Fransa Ligue 1"
+  },
+  "3446630": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:09.188Z",
+    "home": {
+      "name": "Paris FC",
+      "form": [
+        {
+          "res": "D",
+          "score": "2-2",
+          "opp": "AS Roma"
+        },
+        {
+          "res": "W",
+          "score": "0-6",
+          "opp": "Villarreal CF"
+        },
+        {
+          "res": "W",
+          "score": "4-2",
+          "opp": "FC Barcelona"
+        },
+        {
+          "res": "W",
+          "score": "2-4",
+          "opp": "Manchester City FC"
+        }
+      ],
+      "gfTot": 16,
+      "gaTot": 6,
+      "gfAvg": "4.0",
+      "gaAvg": "1.5",
+      "missing": []
+    },
+    "away": {
+      "name": "Le Mans",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "league": "Fransa Ligue 1"
+  },
+  "3446631": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:09.512Z",
+    "home": {
+      "name": "RC Lens",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "away": {
+      "name": "Le Havre ",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "league": "Fransa Ligue 1"
+  },
+  "3446632": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:09.330Z",
+    "home": {
+      "name": "RC Strasbourg",
+      "form": [
+        {
+          "res": "D",
+          "score": "2-2",
+          "opp": "Paris Saint Germain FC"
+        },
+        {
+          "res": "L",
+          "score": "2-3",
+          "opp": "Paris Saint Germain FC"
+        },
+        {
+          "res": "D",
+          "score": "0-0",
+          "opp": "Juventus FC"
+        },
+        {
+          "res": "D",
+          "score": "0-0",
+          "opp": "Juventus FC"
+        }
+      ],
+      "gfTot": 4,
+      "gaTot": 5,
+      "gfAvg": "1.0",
+      "gaAvg": "1.3",
+      "missing": []
+    },
+    "away": {
+      "name": "FC Lorient",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "league": "Fransa Ligue 1"
+  },
+  "3446653": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:12.546Z",
+    "home": {
+      "name": "AC Monza",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "away": {
+      "name": "Como",
+      "form": [
+        {
+          "res": "W",
+          "score": "1-0",
+          "opp": "AEK Athens FC"
+        },
+        {
+          "res": "W",
+          "score": "1-9",
+          "opp": "Racing Club de Lens"
+        },
+        {
+          "res": "W",
+          "score": "4-1",
+          "opp": "Manchester United FC"
+        },
+        {
+          "res": "L",
+          "score": "3-2",
+          "opp": "Feyenoord Rotterdam"
+        },
+        {
+          "res": "W",
+          "score": "4-1",
+          "opp": "Rasen Ballsport Leipzig"
+        }
+      ],
+      "gfTot": 20,
+      "gaTot": 6,
+      "gfAvg": "4.0",
+      "gaAvg": "1.2",
+      "missing": []
+    },
+    "league": "İtalya Serie A"
+  },
+  "3446658": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:10.284Z",
+    "home": {
+      "name": "Frosinone",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "away": {
+      "name": "Inter",
+      "form": [
+        {
+          "res": "W",
+          "score": "2-0",
+          "opp": "VfB Stuttgart 1893"
+        },
+        {
+          "res": "W",
+          "score": "0-3",
+          "opp": "Feyenoord Rotterdam"
+        }
+      ],
+      "gfTot": 5,
+      "gaTot": 0,
+      "gfAvg": "2.5",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "league": "İtalya Serie A"
+  },
+  "3446660": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:09.424Z",
+    "home": {
+      "name": "Napoli",
+      "form": [
+        {
+          "res": "D",
+          "score": "2-2",
+          "opp": "Manchester City FC"
+        },
+        {
+          "res": "L",
+          "score": "4-1",
+          "opp": "FC Porto"
+        },
+        {
+          "res": "W",
+          "score": "4-3",
+          "opp": "FK Bodo Glimt"
+        },
+        {
+          "res": "L",
+          "score": "3-1",
+          "opp": "Villarreal CF"
+        },
+        {
+          "res": "L",
+          "score": "0-1",
+          "opp": "Arsenal FC"
+        }
+      ],
+      "gfTot": 8,
+      "gaTot": 13,
+      "gfAvg": "1.6",
+      "gaAvg": "2.6",
+      "missing": []
+    },
+    "away": {
+      "name": "Lecce",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "league": "İtalya Serie A"
+  },
+  "3446692": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:11.125Z",
+    "home": {
+      "name": "Willem II",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "away": {
+      "name": "Feyenoord",
+      "form": [
+        {
+          "res": "L",
+          "score": "0-1",
+          "opp": "FC Porto"
+        }
+      ],
+      "gfTot": 0,
+      "gaTot": 1,
+      "gfAvg": "0.0",
+      "gaAvg": "1.0",
+      "missing": []
+    },
+    "league": "Hollanda Eredivisie"
+  },
+  "3446693": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:10.092Z",
+    "home": {
+      "name": "Sparta Rotterdam",
+      "form": [
+        {
+          "res": "L",
+          "score": "2-1",
+          "opp": "Larne FC"
+        },
+        {
+          "res": "L",
+          "score": "0-1",
+          "opp": "Larne FC"
+        }
+      ],
+      "gfTot": 1,
+      "gaTot": 3,
+      "gfAvg": "0.5",
+      "gaAvg": "1.5",
+      "missing": []
+    },
+    "away": {
+      "name": "NEC Nijmegen",
+      "form": [
+        {
+          "res": "W",
+          "score": "3-1",
+          "opp": "Stade Rennais FC"
+        },
+        {
+          "res": "W",
+          "score": "3-1",
+          "opp": "AC Omonia Nicosia"
+        },
+        {
+          "res": "W",
+          "score": "2-4",
+          "opp": "GNK Dinamo Zagreb"
+        },
+        {
+          "res": "D",
+          "score": "1-1",
+          "opp": "PFC Levski Sofia"
+        }
+      ],
+      "gfTot": 11,
+      "gaTot": 5,
+      "gfAvg": "2.8",
+      "gaAvg": "1.3",
+      "missing": []
+    },
+    "league": "Hollanda Eredivisie"
+  },
+  "3446694": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:09.890Z",
+    "home": {
+      "name": "AZ Alkmaar",
+      "form": [
+        {
+          "res": "W",
+          "score": "2-4",
+          "opp": "AC Sparta Praha"
+        }
+      ],
+      "gfTot": 4,
+      "gaTot": 2,
+      "gfAvg": "4.0",
+      "gaAvg": "2.0",
+      "missing": []
+    },
+    "away": {
+      "name": "PSV",
+      "form": [
+        {
+          "res": "L",
+          "score": "5-1",
+          "opp": "Real Madrid CF"
+        },
+        {
+          "res": "L",
+          "score": "1-2",
+          "opp": "Club Brugge KV"
+        },
+        {
+          "res": "W",
+          "score": "0-1",
+          "opp": "FC Porto"
+        },
+        {
+          "res": "L",
+          "score": "1-0",
+          "opp": "Rasen Ballsport Leipzig"
+        },
+        {
+          "res": "D",
+          "score": "1-1",
+          "opp": "FC Shakhtar Donetsk"
+        }
+      ],
+      "gfTot": 4,
+      "gaTot": 9,
+      "gfAvg": "0.8",
+      "gaAvg": "1.8",
+      "missing": []
+    },
+    "league": "Hollanda Eredivisie"
+  },
+  "3446695": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:09.094Z",
+    "home": {
+      "name": "Fortuna Sittard",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "away": {
+      "name": "Zwolle",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "league": "Hollanda Eredivisie"
+  },
+  "3446727": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:11.032Z",
+    "home": {
+      "name": "Nacional da Madeira",
+      "form": [
+        {
+          "res": "W",
+          "score": "2-4",
+          "opp": "Olympiakos CFP"
+        },
+        {
+          "res": "L",
+          "score": "0-2",
+          "opp": "Ferencvarosi TC"
+        }
+      ],
+      "gfTot": 4,
+      "gaTot": 4,
+      "gfAvg": "2.0",
+      "gaAvg": "2.0",
+      "missing": []
+    },
+    "away": {
+      "name": "Benfica",
+      "form": [
+        {
+          "res": "L",
+          "score": "4-0",
+          "opp": "FC Viktoria Plzen"
+        },
+        {
+          "res": "W",
+          "score": "3-1",
+          "opp": "KKS Lech Poznan"
+        },
+        {
+          "res": "W",
+          "score": "1-4",
+          "opp": "AC Omonia Nicosia"
+        },
+        {
+          "res": "W",
+          "score": "4-1",
+          "opp": "Celtic FC"
+        }
+      ],
+      "gfTot": 11,
+      "gaTot": 7,
+      "gfAvg": "2.8",
+      "gaAvg": "1.8",
+      "missing": []
+    },
+    "league": "Portekiz Premier Lig"
+  },
+  "3446728": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:09.980Z",
+    "home": {
+      "name": "Santa Clara",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "away": {
+      "name": "FC Porto",
+      "form": [
+        {
+          "res": "W",
+          "score": "0-1",
+          "opp": "Feyenoord Rotterdam"
+        },
+        {
+          "res": "W",
+          "score": "4-1",
+          "opp": "SSC Napoli"
+        },
+        {
+          "res": "L",
+          "score": "0-1",
+          "opp": "PSV Eindhoven"
+        },
+        {
+          "res": "L",
+          "score": "3-2",
+          "opp": "Real Betis Balompie"
+        },
+        {
+          "res": "L",
+          "score": "0-2",
+          "opp": "Manchester City FC"
+        }
+      ],
+      "gfTot": 7,
+      "gaTot": 7,
+      "gfAvg": "1.4",
+      "gaAvg": "1.4",
+      "missing": []
+    },
+    "league": "Portekiz Premier Lig"
+  },
+  "3446729": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:08.896Z",
+    "home": {
+      "name": "Sporting de Braga",
+      "form": [
+        {
+          "res": "L",
+          "score": "2-1",
+          "opp": "Larne FC"
+        },
+        {
+          "res": "L",
+          "score": "0-1",
+          "opp": "Larne FC"
+        }
+      ],
+      "gfTot": 1,
+      "gaTot": 3,
+      "gfAvg": "0.5",
+      "gaAvg": "1.5",
+      "missing": []
+    },
+    "away": {
+      "name": "FC Arouca",
+      "form": [
+        {
+          "res": "D",
+          "score": "1-1",
+          "opp": "Valencia CF"
+        },
+        {
+          "res": "W",
+          "score": "1-0",
+          "opp": "Malaga CF"
+        },
+        {
+          "res": "D",
+          "score": "1-1",
+          "opp": "Athletic Club Bilbao"
+        },
+        {
+          "res": "L",
+          "score": "2-1",
+          "opp": "Real Club Deportivo de La Coruna"
+        },
+        {
+          "res": "L",
+          "score": "2-0",
+          "opp": "Sevilla FC"
+        }
+      ],
+      "gfTot": 4,
+      "gaTot": 6,
+      "gfAvg": "0.8",
+      "gaAvg": "1.2",
+      "missing": []
+    },
+    "league": "Portekiz Premier Lig"
+  },
+  "3446782": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:10.520Z",
+    "home": {
+      "name": "FC Thun",
+      "form": [
+        {
+          "res": "D",
+          "score": "2-2",
+          "opp": "KKS Lech Poznan"
+        },
+        {
+          "res": "L",
+          "score": "7-0",
+          "opp": "KKS Lech Poznan"
+        },
+        {
+          "res": "L",
+          "score": "3-2",
+          "opp": "Vikingur Reykjavik"
+        }
+      ],
+      "gfTot": 4,
+      "gaTot": 12,
+      "gfAvg": "1.3",
+      "gaAvg": "4.0",
+      "missing": []
+    },
+    "away": {
+      "name": "FC Luzern",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "league": "Switzerland Super League"
+  },
+  "3446783": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:10.431Z",
+    "home": {
+      "name": "FC Vaduz",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "away": {
+      "name": "BSC Young Boys",
+      "form": [
+        {
+          "res": "L",
+          "score": "3-2",
+          "opp": "VfB Stuttgart 1893"
+        }
+      ],
+      "gfTot": 2,
+      "gaTot": 3,
+      "gfAvg": "2.0",
+      "gaAvg": "3.0",
+      "missing": []
+    },
+    "league": "Switzerland Super League"
+  },
+  "3446784": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:09.794Z",
+    "home": {
+      "name": "FC Zürich",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "away": {
+      "name": "FC Lugano",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "league": "Switzerland Super League"
+  },
+  "3446791": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:12.360Z",
+    "home": {
+      "name": "Manisa FK",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "away": {
+      "name": "Bandırmaspor",
+      "form": [
+        {
+          "res": "D",
+          "score": "2-2",
+          "opp": "Paris Saint Germain FC"
+        },
+        {
+          "res": "L",
+          "score": "2-3",
+          "opp": "Paris Saint Germain FC"
+        },
+        {
+          "res": "D",
+          "score": "0-0",
+          "opp": "Juventus FC"
+        },
+        {
+          "res": "D",
+          "score": "0-0",
+          "opp": "Juventus FC"
+        }
+      ],
+      "gfTot": 4,
+      "gaTot": 5,
+      "gfAvg": "1.0",
+      "gaAvg": "1.3",
+      "missing": []
+    },
+    "league": "Türkiye 1. Lig"
+  },
+  "3446792": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:11.983Z",
+    "home": {
+      "name": "Amed Sportif ",
+      "form": [
+        {
+          "res": "L",
+          "score": "0-3",
+          "opp": "Qarabag Agdam FK"
+        },
+        {
+          "res": "L",
+          "score": "3-0",
+          "opp": "Qarabag Agdam FK"
+        }
+      ],
+      "gfTot": 0,
+      "gaTot": 6,
+      "gfAvg": "0.0",
+      "gaAvg": "3.0",
+      "missing": []
+    },
+    "away": {
+      "name": "Alanyaspor",
+      "form": [
+        {
+          "res": "D",
+          "score": "2-2",
+          "opp": "Paris Saint Germain FC"
+        },
+        {
+          "res": "L",
+          "score": "2-3",
+          "opp": "Paris Saint Germain FC"
+        },
+        {
+          "res": "D",
+          "score": "0-0",
+          "opp": "Juventus FC"
+        },
+        {
+          "res": "D",
+          "score": "0-0",
+          "opp": "Juventus FC"
+        }
+      ],
+      "gfTot": 4,
+      "gaTot": 5,
+      "gfAvg": "1.0",
+      "gaAvg": "1.3",
+      "missing": []
+    },
+    "league": "Türkiye Süper Lig"
+  },
+  "3446793": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:10.889Z",
+    "home": {
+      "name": "İstanbulspor",
+      "form": [
+        {
+          "res": "L",
+          "score": "2-1",
+          "opp": "Larne FC"
+        },
+        {
+          "res": "L",
+          "score": "0-1",
+          "opp": "Larne FC"
+        }
+      ],
+      "gfTot": 1,
+      "gaTot": 3,
+      "gfAvg": "0.5",
+      "gaAvg": "1.5",
+      "missing": []
+    },
+    "away": {
+      "name": "Ümraniyespor",
+      "form": [
+        {
+          "res": "L",
+          "score": "2-1",
+          "opp": "Larne FC"
+        },
+        {
+          "res": "L",
+          "score": "0-1",
+          "opp": "Larne FC"
+        }
+      ],
+      "gfTot": 1,
+      "gaTot": 3,
+      "gfAvg": "0.5",
+      "gaAvg": "1.5",
+      "missing": []
+    },
+    "league": "Türkiye 1. Lig"
+  },
+  "3446794": {
+    "ok": true,
+    "updatedAt": "2026-12-05T14:04:10.800Z",
+    "home": {
+      "name": "Başakşehir",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "away": {
+      "name": "Fenerbahçe",
+      "form": [
+        {
+          "res": "W",
+          "score": "0-1",
+          "opp": "FC Shakhtar Donetsk"
+        }
+      ],
+      "gfTot": 1,
+      "gaTot": 0,
+      "gfAvg": "1.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "league": "Türkiye Süper Lig"
+  }
+}
