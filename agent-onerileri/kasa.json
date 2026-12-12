@@ -1,0 +1,1103 @@
+{
+ "surum": "2.0",
+ "tarih": "2026-12-12",
+ "uretim_zamani": "2026-12-12T19:16:00+03:00",
+ "baslik": "Agent Önerileri",
+ "ozet": "19:15 turu. Bültende 17 başlamamış maç; Meşin Yuvarlak 6 açık takım önerisi (DataGaffer verisi değişmedi, yeni net favori yok), Agent Macau yeni öneri yok (pencere 22:00'ye kadar, eşik üstü adaylar pencere dışı).",
+ "bacaklar": [
+  {
+   "kod": "futbol",
+   "ad": "Meşin Yuvarlak",
+   "oneriler": [
+    {
+     "mac": "Monchengladbach–Eintracht Frankfurt",
+     "lig": "Almanya Bundesliga",
+     "kickoff_trt": "20:30",
+     "market": "Alt/Üst 2.5",
+     "secim": "Üst",
+     "oran": 1.24,
+     "sinif": "BANKO",
+     "karar": "oyna",
+     "kisa": "2.5 ÜST",
+     "gerekce": "DataGaffer bu maçı günün en hızlı tempolu maçı sayıyor, kaleyi bulan şut beklentisi de günün en yükseği ve 3 ve üstü gol ihtimalini %81 görüyor.",
+     "zayif_yani": "Gol beklentisi iki takıma neredeyse eşit dağılmış (2,1 ve 2,3); takımlardan biri kısır gecesindeyse maç 2 golde kalabilir.",
+     "tur": "takim",
+     "ters_bacak": null,
+     "xgot": "DataGaffer bu maçta kaleyi bulan şutların gol değerini toplam 4,2 bekliyor, günün en yükseği.",
+     "tempo": "DataGaffer'ın tempo puanı 88, günün en yükseği; bu tempodaki 143 maçın %80'inde 3 ve üstü gol olmuş.",
+     "ev_sahasi": "Frankfurt'un deplasman gücü 37, Gladbach'ın kendi sahasındaki gücü 17; bu 20 puanlık fark grubunda saha gücü önde olan taraf 704 maçın %47'sini kazanmış.",
+     "gostergeler": [
+      "tempo",
+      "xGOT",
+      "ceza sahası içi şut",
+      "gol dönüşümü",
+      "isabetli şut"
+     ]
+    },
+    {
+     "mac": "Malaga CF–Barcelona",
+     "lig": "İspanya La Liga",
+     "kickoff_trt": "20:30",
+     "market": "Alt/Üst 3.5",
+     "secim": "Üst",
+     "oran": 1.41,
+     "sinif": "BANKO",
+     "karar": "dikkatle oyna",
+     "kisa": "3.5 ÜST",
+     "gerekce": "DataGaffer 4 ve üstü gole %64 veriyor, günün en yükseği; Barcelona'dan 3,4 gol bekliyor ve net pozisyon beklentisi de günün en yükseği.",
+     "zayif_yani": "Gollerin neredeyse tamamı tek taraftan bekleniyor; Malaga'nın kendi gol beklentisi 1,0 ve Barcelona farkı açıp yavaşlarsa maç 3 golde kalabilir.",
+     "tur": "takim",
+     "ters_bacak": null,
+     "xgot": "DataGaffer bu maçta kaleyi bulan şutların gol değerini toplam 4,0 bekliyor, günün ikincisi; Barcelona deplasmanda 7 maçta maç başı 3,4 üretip 1,2 yiyor, Malaga evde 7 maçta 1,5 üretip 2,0 yiyor.",
+     "tempo": "DataGaffer'ın tempo puanı 74, günün üçüncüsü; bu tempodaki 398 maçın %41'inde 4 ve üstü gol olmuş.",
+     "ev_sahasi": "Barcelona'nın deplasman gücü 80, Malaga'nın kendi sahasındaki gücü 15; bu 65 puanlık fark grubunda saha gücü önde olan taraf 229 maçın %76'sını kazanmış.",
+     "gostergeler": [
+      "tempo",
+      "xGOT",
+      "büyük şans",
+      "gol dönüşümü",
+      "isabetli şut"
+     ]
+    },
+    {
+     "mac": "Heerenveen–Go Ahead Eagles",
+     "lig": "Hollanda Eredivisie",
+     "kickoff_trt": "20:45",
+     "market": "Maç Sonucu",
+     "secim": "1",
+     "oran": 1.47,
+     "sinif": "BANKO",
+     "karar": "oyna",
+     "kisa": "MS1",
+     "gerekce": "DataGaffer Heerenveen'e %62 kazanma şansı veriyor; bu seviyedeki favoriler bu sezon 265 maçın 193'ünü kazandı.",
+     "zayif_yani": "%62 net favori sınırına çok yakın; Heerenveen'in kazanamama ihtimali %38.",
+     "tur": "takim",
+     "ters_bacak": null,
+     "xgot": "DataGaffer bu maçta kaleyi bulan şutların gol değerini toplam 3,2 bekliyor, günün on dördüncüsü; Heerenveen evde 8 maçta maç başı 1,9 üretip 1,3 yiyor.",
+     "tempo": "DataGaffer'ın tempo puanı 74, günün dördüncüsü; bu tempodaki 398 maçın %66'sında 3 ve üstü gol olmuş.",
+     "ev_sahasi": "Heerenveen kendi sahasında 75 puanlık güçte, Go Ahead deplasmanda 20; aradaki 55 puanlık fark grubunda saha gücü önde olan taraf 274 maçın %72'sini kazanmış.",
+     "gostergeler": [
+      "net favori"
+     ]
+    },
+    {
+     "mac": "Maritimo–Rio Ave",
+     "lig": "Portekiz Premier Lig",
+     "kickoff_trt": "21:00",
+     "market": "Alt/Üst 2.5",
+     "secim": "Alt",
+     "oran": 1.53,
+     "sinif": "BANKO",
+     "karar": "dikkatle oyna",
+     "kisa": "2.5 ALT",
+     "gerekce": "DataGaffer bu maça günün en düşük ikinci tempo puanını veriyor ve 2 ve altı gole %58 ihtimal görüyor.",
+     "zayif_yani": "Maritimo evde 6 maçta maç başı 1,8, Rio Ave deplasmanda 1,3 gol yiyor; iki savunma da sızdırıyor.",
+     "tur": "takim",
+     "ters_bacak": null,
+     "xgot": "DataGaffer bu maçta kaleyi bulan şutların gol değerini toplam 2,5 bekliyor, günün alt çeyreğinde; Maritimo evde 6 maçta maç başı 1,1 üretip 1,4 yiyor, Rio Ave deplasmanda 6 maçta 0,8 üretip 1,7 yiyor.",
+     "tempo": "DataGaffer'ın tempo puanı 21, günün en düşük ikincisi; bu tempodaki 232 maçın yalnız %39'unda 3 ve üstü gol olmuş.",
+     "ev_sahasi": "Rio Ave'nin deplasman gücü 39, Maritimo'nun kendi sahasındaki gücü 10; bu 29 puanlık fark grubunda saha gücü önde olan taraf 671 maçın %52'sini kazanmış.",
+     "gostergeler": [
+      "tempo",
+      "xGOT",
+      "büyük şans",
+      "ceza sahası içi şut"
+     ]
+    },
+    {
+     "mac": "Real Betis–Santander",
+     "lig": "İspanya La Liga",
+     "kickoff_trt": "23:00",
+     "market": "Maç Sonucu",
+     "secim": "1",
+     "oran": 1.32,
+     "sinif": "BANKO",
+     "karar": "oyna",
+     "kisa": "MS1",
+     "gerekce": "DataGaffer Real Betis'e %64 kazanma şansı veriyor; bu seviyedeki favoriler bu sezon 265 maçın 193'ünü kazandı.",
+     "zayif_yani": "DataGaffer beraberlik ve Santander galibiyetine toplam %36 bırakıyor; sınır %60'a yakın bir favori.",
+     "tur": "takim",
+     "ters_bacak": null,
+     "xgot": "DataGaffer bu maçta kaleyi bulan şutların gol değerini toplam 3,8 bekliyor, günün beşincisi; Real Betis evde 7 maçta maç başı 2,0 üretip 1,7 yiyor.",
+     "tempo": "DataGaffer'ın tempo puanı 76, günün ikincisi; bu tempodaki 303 maçın %74'ünde 3 ve üstü gol olmuş.",
+     "ev_sahasi": "Real Betis kendi sahasında 65 puanlık güçte, Santander deplasmanda 23; aradaki 42 puanlık fark grubunda saha gücü önde olan taraf 468 maçın %61'ini kazanmış.",
+     "gostergeler": [
+      "net favori"
+     ]
+    },
+    {
+     "mac": "Real Betis–Santander",
+     "lig": "İspanya La Liga",
+     "kickoff_trt": "23:00",
+     "market": "Karşılıklı Gol",
+     "secim": "Var",
+     "oran": 1.28,
+     "sinif": "BANKO",
+     "karar": "dikkatle oyna",
+     "kisa": "KG VAR",
+     "gerekce": "DataGaffer iki takımın da gol bulmasına %70 ihtimal veriyor, Santander'den de 1,4 gol bekliyor ve maçı günün en hızlı ikinci tempolu maçı sayıyor.",
+     "zayif_yani": "Golün ağırlığı Betis'te (2,6'ya 1,4); Santander'in golü Betis'in evde maç başı 1,3 yeme ortalamasına yaslanıyor.",
+     "tur": "takim",
+     "ters_bacak": null,
+     "xgot": "DataGaffer bu maçta kaleyi bulan şutların gol değerini toplam 3,8 bekliyor, günün beşincisi; Real Betis evde 7 maçta maç başı 2,0 üretip 1,7 yiyor.",
+     "tempo": "DataGaffer'ın tempo puanı 76, günün ikincisi; bu tempodaki 303 maçın %71'inde iki takım da gol atmış.",
+     "ev_sahasi": "Real Betis kendi sahasında 65 puanlık güçte, Santander deplasmanda 23; aradaki 42 puanlık fark grubunda saha gücü önde olan taraf 468 maçın %61'ini kazanmış.",
+     "gostergeler": [
+      "tempo",
+      "xGOT",
+      "isabetli şut"
+     ]
+    }
+   ],
+   "bos_siniflar": [
+    "PLASE",
+    "SÜRPRİZ"
+   ]
+  },
+  {
+   "kod": "hareket",
+   "ad": "Agent Macau",
+   "oneriler": [],
+   "bos_siniflar": [
+    "BANKO",
+    "PLASE",
+    "SÜRPRİZ"
+   ],
+   "kontrol_saati": "19:17"
+  },
+  {
+   "kod": "x",
+   "ad": "X — @futbolapexx",
+   "oneriler": [],
+   "bos_siniflar": [
+    "BANKO",
+    "PLASE",
+    "SÜRPRİZ"
+   ]
+  }
+ ],
+ "karne": {
+  "satirlar": [
+   {
+    "ad": "Meşin Yuvarlak",
+    "kapanan": 340,
+    "tuttu": 216,
+    "isabet": 63.5,
+    "acik": 12,
+    "beklenen": 64.4,
+    "fark": -0.9,
+    "fark_pay": 5.0,
+    "fark_eski": -0.0,
+    "siniflar": {
+     "BANKO": {
+      "kapanan": 324,
+      "tuttu": 207,
+      "beklenen": 65.2
+     },
+     "PLASE": {
+      "kapanan": 16,
+      "tuttu": 9,
+      "beklenen": 48.2
+     },
+     "SÜRPRİZ": {
+      "kapanan": 0,
+      "tuttu": 0
+     }
+    }
+   },
+   {
+    "ad": "Agent Macau",
+    "kapanan": 295,
+    "tuttu": 166,
+    "isabet": 56.3,
+    "acik": 5,
+    "beklenen": 54.0,
+    "fark": 2.3,
+    "fark_pay": 5.6,
+    "fark_eski": 2.6,
+    "siniflar": {
+     "BANKO": {
+      "kapanan": 205,
+      "tuttu": 133,
+      "beklenen": 59.2
+     },
+     "PLASE": {
+      "kapanan": 81,
+      "tuttu": 31,
+      "beklenen": 43.5
+     },
+     "SÜRPRİZ": {
+      "kapanan": 9,
+      "tuttu": 2,
+      "beklenen": 29.5
+     }
+    }
+   },
+   {
+    "ad": "X — @futbolapexx",
+    "kapanan": 32,
+    "tuttu": 14,
+    "isabet": 43.8,
+    "acik": 3,
+    "beklenen": 43.6,
+    "fark": 0.1,
+    "fark_pay": 17.1,
+    "fark_eski": 0.1,
+    "siniflar": {
+     "BANKO": {
+      "kapanan": 3,
+      "tuttu": 2,
+      "beklenen": 49.7
+     },
+     "PLASE": {
+      "kapanan": 28,
+      "tuttu": 12,
+      "beklenen": 43.8
+     },
+     "SÜRPRİZ": {
+      "kapanan": 1,
+      "tuttu": 0,
+      "beklenen": 21.2
+     }
+    }
+   }
+  ],
+  "olcum": [
+   {
+    "ad": "İki Agent'ın ortak önerileri",
+    "kapanan": 4,
+    "tuttu": 2,
+    "isabet": 50.0,
+    "acik": 0,
+    "beklenen": 60.8,
+    "fark": -10.8,
+    "fark_pay": 47.3,
+    "fark_eski": -10.1,
+    "siniflar": null
+   }
+  ]
+ },
+ "hareket_tablo": {
+  "esik": 7.0,
+  "saatler": [
+   "11:30",
+   "13:15",
+   "16:15",
+   "19:15"
+  ],
+  "son": "19:16",
+  "son_etiket": "19:15",
+  "limit": 15,
+  "kickoff_son": null,
+  "tablo_filtresi": "Tablolar oranı en az %7 değişen seçimleri gösterir; öneri eşiği puandır.",
+  "aciklama": "Öneri eşiği 5 puan; puanın daha büyük olması daha güçlü sinyal olduğunu göstermedi (2 Kas 2026 ölçümü). Puan, bahsin kazanma ihtimalinin açılıştan bu yana kaç puan arttığıdır; iddaa'nın kâr payı çıkarılarak hesaplanır (ör. ihtimal %50'den %57'ye çıktıysa +7 puan).",
+  "dusen_toplam": 78,
+  "yukselen_toplam": 92,
+  "dusenler": [
+   {
+    "mac": "Zulte Waregem - Standard Liege",
+    "kickoff": "22:45",
+    "secim": "Alt 1.5",
+    "acilis": "3.87",
+    "simdi": "3.08",
+    "degisim": -20.4,
+    "puan": 5.57,
+    "zirve": -22.7,
+    "zirve_saat": "13:15",
+    "zirve_ayri": true,
+    "sinif": "SÜRPRİZ",
+    "durum": "SABİT"
+   },
+   {
+    "mac": "Malaga CF - Barcelona",
+    "kickoff": "20:30",
+    "secim": "Ev sahibi",
+    "acilis": "15.9",
+    "simdi": "12.75",
+    "degisim": -19.8,
+    "puan": null,
+    "zirve": -32.1,
+    "zirve_saat": "11:30",
+    "zirve_ayri": true,
+    "sinif": "SÜRPRİZ",
+    "durum": "YAVAŞLADI"
+   },
+   {
+    "mac": "Malaga CF - Barcelona",
+    "kickoff": "20:30",
+    "secim": "Ev Üst 2.5",
+    "acilis": "14.45",
+    "simdi": "11.9",
+    "degisim": -17.6,
+    "puan": null,
+    "zirve": -32.4,
+    "zirve_saat": "13:15",
+    "zirve_ayri": true,
+    "sinif": "SÜRPRİZ",
+    "durum": "YAVAŞLADI"
+   },
+   {
+    "mac": "Brest - Troyes",
+    "kickoff": "22:45",
+    "secim": "Dep Üst 2.5",
+    "acilis": "8.89",
+    "simdi": "7.4",
+    "degisim": -16.8,
+    "puan": null,
+    "zirve": -16.8,
+    "zirve_saat": "19:15",
+    "zirve_ayri": false,
+    "sinif": "SÜRPRİZ",
+    "durum": "HIZLANDI"
+   },
+   {
+    "mac": "Gil Vicente - Sporting Lizbon",
+    "kickoff": "23:30",
+    "secim": "Dep Alt 0.5",
+    "acilis": "5.14",
+    "simdi": "4.33",
+    "degisim": -15.8,
+    "puan": null,
+    "zirve": -17.3,
+    "zirve_saat": "13:15",
+    "zirve_ayri": true,
+    "sinif": "SÜRPRİZ",
+    "durum": "SABİT"
+   },
+   {
+    "mac": "Real Betis - Santander",
+    "kickoff": "23:00",
+    "secim": "Deplasman",
+    "acilis": "6",
+    "simdi": "5.06",
+    "degisim": -15.7,
+    "puan": 2.72,
+    "zirve": -18.7,
+    "zirve_saat": "16:15",
+    "zirve_ayri": true,
+    "sinif": "SÜRPRİZ",
+    "durum": "YAVAŞLADI"
+   },
+   {
+    "mac": "Zulte Waregem - Standard Liege",
+    "kickoff": "22:45",
+    "secim": "Dep Alt 0.5",
+    "acilis": "3.52",
+    "simdi": "2.97",
+    "degisim": -15.6,
+    "puan": 4.48,
+    "zirve": -19.0,
+    "zirve_saat": "13:15",
+    "zirve_ayri": true,
+    "sinif": "SÜRPRİZ",
+    "durum": "SABİT"
+   },
+   {
+    "mac": "Zulte Waregem - Standard Liege",
+    "kickoff": "22:45",
+    "secim": "Alt 2.5",
+    "acilis": "1.91",
+    "simdi": "1.62",
+    "degisim": -15.2,
+    "puan": 7.83,
+    "zirve": -16.8,
+    "zirve_saat": "13:15",
+    "zirve_ayri": true,
+    "sinif": "BANKO",
+    "durum": "SABİT"
+   },
+   {
+    "mac": "Malaga CF - Barcelona",
+    "kickoff": "20:30",
+    "secim": "İY Ev",
+    "acilis": "10.7",
+    "simdi": "9.15",
+    "degisim": -14.5,
+    "puan": 1.36,
+    "zirve": -24.9,
+    "zirve_saat": "11:30",
+    "zirve_ayri": true,
+    "sinif": "SÜRPRİZ",
+    "durum": "YAVAŞLADI"
+   },
+   {
+    "mac": "Real Betis - Santander",
+    "kickoff": "23:00",
+    "secim": "Dep Üst 2.5",
+    "acilis": "6.51",
+    "simdi": "5.61",
+    "degisim": -13.8,
+    "puan": null,
+    "zirve": -17.5,
+    "zirve_saat": "11:30",
+    "zirve_ayri": true,
+    "sinif": "SÜRPRİZ",
+    "durum": "YAVAŞLADI"
+   },
+   {
+    "mac": "Zulte Waregem - Standard Liege",
+    "kickoff": "22:45",
+    "secim": "Ev Alt 0.5",
+    "acilis": "3.58",
+    "simdi": "3.09",
+    "degisim": -13.7,
+    "puan": 3.64,
+    "zirve": -13.7,
+    "zirve_saat": "16:15",
+    "zirve_ayri": false,
+    "sinif": "SÜRPRİZ",
+    "durum": "SABİT"
+   },
+   {
+    "mac": "Malaga CF - Barcelona",
+    "kickoff": "20:30",
+    "secim": "Ev Üst 1.5",
+    "acilis": "4.51",
+    "simdi": "3.9",
+    "degisim": -13.5,
+    "puan": 2.81,
+    "zirve": -26.4,
+    "zirve_saat": "11:30",
+    "zirve_ayri": true,
+    "sinif": "SÜRPRİZ",
+    "durum": "YAVAŞLADI"
+   },
+   {
+    "mac": "Zulte Waregem - Standard Liege",
+    "kickoff": "22:45",
+    "secim": "İY Alt 0.5",
+    "acilis": "2.96",
+    "simdi": "2.57",
+    "degisim": -13.2,
+    "puan": 4.4,
+    "zirve": -14.5,
+    "zirve_saat": "13:15",
+    "zirve_ayri": true,
+    "sinif": "SÜRPRİZ",
+    "durum": "SABİT"
+   },
+   {
+    "mac": "Brest - Troyes",
+    "kickoff": "22:45",
+    "secim": "Üst 4.5",
+    "acilis": "5.27",
+    "simdi": "4.58",
+    "degisim": -13.1,
+    "puan": null,
+    "zirve": -13.1,
+    "zirve_saat": "16:15",
+    "zirve_ayri": false,
+    "sinif": "SÜRPRİZ",
+    "durum": "SABİT"
+   },
+   {
+    "mac": "Malaga CF - Barcelona",
+    "kickoff": "20:30",
+    "secim": "ÇŞ 1X",
+    "acilis": "5.18",
+    "simdi": "4.5",
+    "degisim": -13.1,
+    "puan": null,
+    "zirve": -21.0,
+    "zirve_saat": "11:30",
+    "zirve_ayri": true,
+    "sinif": "SÜRPRİZ",
+    "durum": "YAVAŞLADI"
+   }
+  ],
+  "yukselenler": [
+   {
+    "mac": "Zulte Waregem - Standard Liege",
+    "kickoff": "22:45",
+    "secim": "Üst 4.5",
+    "acilis": "4.73",
+    "simdi": "6.51",
+    "degisim": 37.6,
+    "puan": null,
+    "zirve": 43.6,
+    "zirve_saat": "13:15",
+    "zirve_ayri": true,
+    "sinif": "SÜRPRİZ",
+    "durum": "YAVAŞLADI"
+   },
+   {
+    "mac": "Zulte Waregem - Standard Liege",
+    "kickoff": "22:45",
+    "secim": "Dep Üst 2.5",
+    "acilis": "4.57",
+    "simdi": "5.9",
+    "degisim": 29.1,
+    "puan": null,
+    "zirve": 37.0,
+    "zirve_saat": "13:15",
+    "zirve_ayri": true,
+    "sinif": "SÜRPRİZ",
+    "durum": "SABİT"
+   },
+   {
+    "mac": "Zulte Waregem - Standard Liege",
+    "kickoff": "22:45",
+    "secim": "Üst 3.5",
+    "acilis": "2.51",
+    "simdi": "3.18",
+    "degisim": 26.7,
+    "puan": -7.05,
+    "zirve": 30.7,
+    "zirve_saat": "13:15",
+    "zirve_ayri": true,
+    "sinif": "SÜRPRİZ",
+    "durum": "SABİT"
+   },
+   {
+    "mac": "Maritimo - Rio Ave",
+    "kickoff": "21:00",
+    "secim": "Dep Üst 2.5",
+    "acilis": "7.82",
+    "simdi": "9.86",
+    "degisim": 26.1,
+    "puan": null,
+    "zirve": 31.1,
+    "zirve_saat": "16:15",
+    "zirve_ayri": true,
+    "sinif": "SÜRPRİZ",
+    "durum": "YAVAŞLADI"
+   },
+   {
+    "mac": "Zulte Waregem - Standard Liege",
+    "kickoff": "22:45",
+    "secim": "Ev Üst 2.5",
+    "acilis": "4.47",
+    "simdi": "5.51",
+    "degisim": 23.3,
+    "puan": null,
+    "zirve": 23.3,
+    "zirve_saat": "16:15",
+    "zirve_ayri": false,
+    "sinif": "SÜRPRİZ",
+    "durum": "SABİT"
+   },
+   {
+    "mac": "Maritimo - Rio Ave",
+    "kickoff": "21:00",
+    "secim": "Üst 4.5",
+    "acilis": "6.63",
+    "simdi": "8.15",
+    "degisim": 22.9,
+    "puan": null,
+    "zirve": 28.2,
+    "zirve_saat": "16:15",
+    "zirve_ayri": true,
+    "sinif": "SÜRPRİZ",
+    "durum": "YAVAŞLADI"
+   },
+   {
+    "mac": "Lecce - Sassuolo",
+    "kickoff": "20:00",
+    "secim": "Üst 4.5",
+    "acilis": "5.17",
+    "simdi": "6.28",
+    "degisim": 21.5,
+    "puan": null,
+    "zirve": 21.5,
+    "zirve_saat": "19:15",
+    "zirve_ayri": false,
+    "sinif": "SÜRPRİZ",
+    "durum": "HIZLANDI"
+   },
+   {
+    "mac": "Gil Vicente - Sporting Lizbon",
+    "kickoff": "23:30",
+    "secim": "Dep Üst 2.5",
+    "acilis": "2.9",
+    "simdi": "3.49",
+    "degisim": 20.3,
+    "puan": -4.82,
+    "zirve": 22.8,
+    "zirve_saat": "13:15",
+    "zirve_ayri": true,
+    "sinif": "SÜRPRİZ",
+    "durum": "SABİT"
+   },
+   {
+    "mac": "Lecce - Sassuolo",
+    "kickoff": "20:00",
+    "secim": "Ev Üst 2.5",
+    "acilis": "4.77",
+    "simdi": "5.71",
+    "degisim": 19.7,
+    "puan": null,
+    "zirve": 19.7,
+    "zirve_saat": "19:15",
+    "zirve_ayri": false,
+    "sinif": "SÜRPRİZ",
+    "durum": "HIZLANDI"
+   },
+   {
+    "mac": "Le Havre - Le Mans",
+    "kickoff": "22:45",
+    "secim": "Üst 4.5",
+    "acilis": "5.15",
+    "simdi": "6.13",
+    "degisim": 19.0,
+    "puan": null,
+    "zirve": 19.0,
+    "zirve_saat": "13:15",
+    "zirve_ayri": false,
+    "sinif": "SÜRPRİZ",
+    "durum": "SABİT"
+   },
+   {
+    "mac": "Le Havre - Le Mans",
+    "kickoff": "22:45",
+    "secim": "Dep Üst 2.5",
+    "acilis": "4.6",
+    "simdi": "5.46",
+    "degisim": 18.7,
+    "puan": null,
+    "zirve": 19.8,
+    "zirve_saat": "13:15",
+    "zirve_ayri": true,
+    "sinif": "SÜRPRİZ",
+    "durum": "HIZLANDI"
+   },
+   {
+    "mac": "Angers - Strasbourg",
+    "kickoff": "22:45",
+    "secim": "Üst 4.5",
+    "acilis": "4.38",
+    "simdi": "5.19",
+    "degisim": 18.5,
+    "puan": null,
+    "zirve": 18.5,
+    "zirve_saat": "19:15",
+    "zirve_ayri": false,
+    "sinif": "SÜRPRİZ",
+    "durum": "HIZLANDI"
+   },
+   {
+    "mac": "Zulte Waregem - Standard Liege",
+    "kickoff": "22:45",
+    "secim": "İY KG Var",
+    "acilis": "3.63",
+    "simdi": "4.29",
+    "degisim": 18.2,
+    "puan": -3.77,
+    "zirve": 21.2,
+    "zirve_saat": "13:15",
+    "zirve_ayri": true,
+    "sinif": "SÜRPRİZ",
+    "durum": "SABİT"
+   },
+   {
+    "mac": "RAAL La Louviere - Antwerp",
+    "kickoff": "20:15",
+    "secim": "Üst 4.5",
+    "acilis": "5.76",
+    "simdi": "6.8",
+    "degisim": 18.1,
+    "puan": null,
+    "zirve": 18.1,
+    "zirve_saat": "19:15",
+    "zirve_ayri": false,
+    "sinif": "SÜRPRİZ",
+    "durum": "HIZLANDI"
+   },
+   {
+    "mac": "Gil Vicente - Sporting Lizbon",
+    "kickoff": "23:30",
+    "secim": "Üst 4.5",
+    "acilis": "4.98",
+    "simdi": "5.87",
+    "degisim": 17.9,
+    "puan": null,
+    "zirve": 21.9,
+    "zirve_saat": "11:30",
+    "zirve_ayri": true,
+    "sinif": "SÜRPRİZ",
+    "durum": "SABİT"
+   }
+  ],
+  "aday_esigi_puan": 5.0,
+  "adaylar": [
+   {
+    "mac": "Zulte Waregem - Standard Liege",
+    "kickoff": "22:45",
+    "secim": "Alt 2.5",
+    "acilis": "1.91",
+    "simdi": "1.62",
+    "puan": 7.83,
+    "band": "≥5p",
+    "sinif": "BANKO",
+    "degisim": -15.2,
+    "cekim": "19:16",
+    "ayni_macta_dusen": [
+     {
+      "secim": "Alt 3.5",
+      "puan": 7.05
+     },
+     {
+      "secim": "KG Yok",
+      "puan": 6.15
+     },
+     {
+      "secim": "Dep Alt 1.5",
+      "puan": 6.08
+     },
+     {
+      "secim": "Alt 1.5",
+      "puan": 5.57
+     },
+     {
+      "secim": "Ev Alt 1.5",
+      "puan": 5.26
+     },
+     {
+      "secim": "İY Alt 1.5",
+      "puan": 5.12
+     },
+     {
+      "secim": "Dep Alt 0.5",
+      "puan": 4.48
+     },
+     {
+      "secim": "İY Alt 0.5",
+      "puan": 4.4
+     }
+    ]
+   },
+   {
+    "mac": "Zulte Waregem - Standard Liege",
+    "kickoff": "22:45",
+    "secim": "Alt 3.5",
+    "acilis": "1.29",
+    "simdi": "1.17",
+    "puan": 7.05,
+    "band": "≥5p",
+    "sinif": "BANKO",
+    "degisim": -9.3,
+    "cekim": "19:16",
+    "ayni_macta_dusen": [
+     {
+      "secim": "Alt 2.5",
+      "puan": 7.83
+     },
+     {
+      "secim": "KG Yok",
+      "puan": 6.15
+     },
+     {
+      "secim": "Dep Alt 1.5",
+      "puan": 6.08
+     },
+     {
+      "secim": "Alt 1.5",
+      "puan": 5.57
+     },
+     {
+      "secim": "Ev Alt 1.5",
+      "puan": 5.26
+     },
+     {
+      "secim": "İY Alt 1.5",
+      "puan": 5.12
+     },
+     {
+      "secim": "Dep Alt 0.5",
+      "puan": 4.48
+     },
+     {
+      "secim": "İY Alt 0.5",
+      "puan": 4.4
+     }
+    ]
+   },
+   {
+    "mac": "Zulte Waregem - Standard Liege",
+    "kickoff": "22:45",
+    "secim": "KG Yok",
+    "acilis": "2.09",
+    "simdi": "1.82",
+    "puan": 6.15,
+    "band": "≥5p",
+    "sinif": "PLASE",
+    "degisim": -12.9,
+    "cekim": "19:16",
+    "ayni_macta_dusen": [
+     {
+      "secim": "Alt 2.5",
+      "puan": 7.83
+     },
+     {
+      "secim": "Alt 3.5",
+      "puan": 7.05
+     },
+     {
+      "secim": "Dep Alt 1.5",
+      "puan": 6.08
+     },
+     {
+      "secim": "Alt 1.5",
+      "puan": 5.57
+     },
+     {
+      "secim": "Ev Alt 1.5",
+      "puan": 5.26
+     },
+     {
+      "secim": "İY Alt 1.5",
+      "puan": 5.12
+     },
+     {
+      "secim": "Dep Alt 0.5",
+      "puan": 4.48
+     },
+     {
+      "secim": "İY Alt 0.5",
+      "puan": 4.4
+     }
+    ]
+   },
+   {
+    "mac": "Zulte Waregem - Standard Liege",
+    "kickoff": "22:45",
+    "secim": "Dep Alt 1.5",
+    "acilis": "1.49",
+    "simdi": "1.35",
+    "puan": 6.08,
+    "band": "≥5p",
+    "sinif": "BANKO",
+    "degisim": -9.4,
+    "cekim": "19:16",
+    "ayni_macta_dusen": [
+     {
+      "secim": "Alt 2.5",
+      "puan": 7.83
+     },
+     {
+      "secim": "Alt 3.5",
+      "puan": 7.05
+     },
+     {
+      "secim": "KG Yok",
+      "puan": 6.15
+     },
+     {
+      "secim": "Alt 1.5",
+      "puan": 5.57
+     },
+     {
+      "secim": "Ev Alt 1.5",
+      "puan": 5.26
+     },
+     {
+      "secim": "İY Alt 1.5",
+      "puan": 5.12
+     },
+     {
+      "secim": "Dep Alt 0.5",
+      "puan": 4.48
+     },
+     {
+      "secim": "İY Alt 0.5",
+      "puan": 4.4
+     }
+    ]
+   },
+   {
+    "mac": "Gil Vicente - Sporting Lizbon",
+    "kickoff": "23:30",
+    "secim": "Dep Alt 1.5",
+    "acilis": "1.92",
+    "simdi": "1.71",
+    "puan": 5.64,
+    "band": "≥5p",
+    "sinif": "BANKO",
+    "degisim": -10.9,
+    "cekim": "19:16",
+    "ayni_macta_dusen": [
+     {
+      "secim": "Dep Alt 2.5",
+      "puan": 4.82
+     },
+     {
+      "secim": "Alt 2.5",
+      "puan": 4.22
+     },
+     {
+      "secim": "Alt 3.5",
+      "puan": 3.65
+     },
+     {
+      "secim": "İY Alt 1.5",
+      "puan": 3.11
+     },
+     {
+      "secim": "Alt 1.5",
+      "puan": 2.82
+     },
+     {
+      "secim": "Ev sahibi",
+      "puan": 2.78
+     },
+     {
+      "secim": "İY Alt 0.5",
+      "puan": 2.54
+     },
+     {
+      "secim": "ÇŞ 1X",
+      "puan": 2.3
+     }
+    ]
+   },
+   {
+    "mac": "Zulte Waregem - Standard Liege",
+    "kickoff": "22:45",
+    "secim": "Alt 1.5",
+    "acilis": "3.87",
+    "simdi": "3.08",
+    "puan": 5.57,
+    "band": "≥5p",
+    "sinif": "SÜRPRİZ",
+    "degisim": -20.4,
+    "cekim": "19:16",
+    "ayni_macta_dusen": [
+     {
+      "secim": "Alt 2.5",
+      "puan": 7.83
+     },
+     {
+      "secim": "Alt 3.5",
+      "puan": 7.05
+     },
+     {
+      "secim": "KG Yok",
+      "puan": 6.15
+     },
+     {
+      "secim": "Dep Alt 1.5",
+      "puan": 6.08
+     },
+     {
+      "secim": "Ev Alt 1.5",
+      "puan": 5.26
+     },
+     {
+      "secim": "İY Alt 1.5",
+      "puan": 5.12
+     },
+     {
+      "secim": "Dep Alt 0.5",
+      "puan": 4.48
+     },
+     {
+      "secim": "İY Alt 0.5",
+      "puan": 4.4
+     }
+    ]
+   },
+   {
+    "mac": "Zulte Waregem - Standard Liege",
+    "kickoff": "22:45",
+    "secim": "Ev Alt 1.5",
+    "acilis": "1.5",
+    "simdi": "1.37",
+    "puan": 5.26,
+    "band": "≥5p",
+    "sinif": "BANKO",
+    "degisim": -8.7,
+    "cekim": "19:16",
+    "ayni_macta_dusen": [
+     {
+      "secim": "Alt 2.5",
+      "puan": 7.83
+     },
+     {
+      "secim": "Alt 3.5",
+      "puan": 7.05
+     },
+     {
+      "secim": "KG Yok",
+      "puan": 6.15
+     },
+     {
+      "secim": "Dep Alt 1.5",
+      "puan": 6.08
+     },
+     {
+      "secim": "Alt 1.5",
+      "puan": 5.57
+     },
+     {
+      "secim": "İY Alt 1.5",
+      "puan": 5.12
+     },
+     {
+      "secim": "Dep Alt 0.5",
+      "puan": 4.48
+     },
+     {
+      "secim": "İY Alt 0.5",
+      "puan": 4.4
+     }
+    ]
+   },
+   {
+    "mac": "Zulte Waregem - Standard Liege",
+    "kickoff": "22:45",
+    "secim": "İY Alt 1.5",
+    "acilis": "1.36",
+    "simdi": "1.26",
+    "puan": 5.12,
+    "band": "≥5p",
+    "sinif": "BANKO",
+    "degisim": -7.4,
+    "cekim": "19:16",
+    "ayni_macta_dusen": [
+     {
+      "secim": "Alt 2.5",
+      "puan": 7.83
+     },
+     {
+      "secim": "Alt 3.5",
+      "puan": 7.05
+     },
+     {
+      "secim": "KG Yok",
+      "puan": 6.15
+     },
+     {
+      "secim": "Dep Alt 1.5",
+      "puan": 6.08
+     },
+     {
+      "secim": "Alt 1.5",
+      "puan": 5.57
+     },
+     {
+      "secim": "Ev Alt 1.5",
+      "puan": 5.26
+     },
+     {
+      "secim": "Dep Alt 0.5",
+      "puan": 4.48
+     },
+     {
+      "secim": "İY Alt 0.5",
+      "puan": 4.4
+     }
+    ]
+   }
+  ]
+ },
+ "pencere": {
+  "tur": "19:15",
+  "kickoff_son": "22:00",
+  "metin": "Pencere: 22:00'ye kadar başlayan maçlar"
+ },
+ "ortak": [],
+ "datagaffer_100": {
+  "kaldirildi": true,
+  "kayitlar": [],
+  "okunan_takim": 0
+ }
+}
