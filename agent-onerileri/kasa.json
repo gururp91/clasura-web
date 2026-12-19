@@ -1,0 +1,1657 @@
+{
+ "surum": "2.0",
+ "tarih": "2026-12-19",
+ "uretim_zamani": "2026-12-19T16:28:00+03:00",
+ "baslik": "Agent Önerileri",
+ "ozet": "16:15 turu. 26 maçın oranı izlendi. Günlük Agent Önerileri: 6 öneri kilitli, başlamamış 6. Agent Macau: 1 öneri. X: 0 açık tercih.",
+ "bacaklar": [
+  {
+   "kod": "alti",
+   "ad": "Günlük Agent Önerileri",
+   "alt_baslik": "2 Banko, 2 Plase, 2 Sürpriz",
+   "oneriler": [
+    {
+     "mac": "Elversberg–Hamburg",
+     "lig": "Almanya Bundesliga",
+     "kickoff_trt": "17:30",
+     "market": "Ev Sahibi Alt/Üst 1.5",
+     "secim": "Üst",
+     "oran": 1.43,
+     "sinif": "BANKO",
+     "karar": "dikkatle oyna",
+     "kisa": "EV 1.5 ÜST",
+     "gerekce": "Elversberg evindeki son dört maçın üçünde en az 4 gol attı. Hamburg son dört deplasmanda 9 gol yedi.",
+     "zayif_yani": "Elversberg dalgalı bir takım, evindeki Freiburg maçında hiç gol atamadı.",
+     "tur": "takim",
+     "ters_bacak": null
+    },
+    {
+     "mac": "B. Leverkusen–Eintracht Frankfurt",
+     "lig": "Almanya Bundesliga",
+     "kickoff_trt": "17:30",
+     "market": "Maç Sonucu",
+     "secim": "1",
+     "oran": 1.28,
+     "sinif": "BANKO",
+     "karar": "dikkatle oyna",
+     "kisa": "MS1",
+     "gerekce": "Leverkusen son beş maçını kazandı, 14 gol atıp 2 gol yedi. Frankfurt'ta kaptan stoper Robin Koch yok.",
+     "zayif_yani": "Frankfurt ligde son altı maçında yenilmedi, son üç deplasmanı da 2-2 bitti.",
+     "tur": "takim",
+     "ters_bacak": null
+    },
+    {
+     "mac": "Leipzig–B. Dortmund",
+     "lig": "Almanya Bundesliga",
+     "kickoff_trt": "20:30",
+     "market": "Ev Sahibi Alt/Üst 2.5",
+     "secim": "Üst",
+     "oran": 1.94,
+     "sinif": "PLASE",
+     "karar": "dikkatle oyna",
+     "kisa": "EV 2.5 ÜST",
+     "gerekce": "Leipzig ligde evindeki altı maçın beşinde en az 3 gol attı. Dortmund'da kaleci Kobel sakat, orta sahada Nmecha cezalı.",
+     "zayif_yani": "Dortmund bu sezon hiçbir deplasmanda 2 golden fazla yemedi.",
+     "tur": "takim",
+     "ters_bacak": null
+    },
+    {
+     "mac": "Charleroi–KRC Genk",
+     "lig": "Belçika Pro Lig",
+     "kickoff_trt": "22:45",
+     "market": "Maç Sonucu",
+     "secim": "1",
+     "oran": 2.09,
+     "sinif": "PLASE",
+     "karar": "dikkatle oyna",
+     "kisa": "MS1",
+     "gerekce": "Genk son dört deplasmanın üçünü gol atamadan kaybetti. Charleroi'yı da son beş karşılaşmada yenemedi.",
+     "zayif_yani": "Charleroi son üç maçını kazanamadı, geçen hafta Anderlecht'e 3-0 kaybetti.",
+     "tur": "takim",
+     "ters_bacak": null
+    },
+    {
+     "mac": "Leeds United–Fulham",
+     "lig": "İngiltere Premier Lig",
+     "kickoff_trt": "18:00",
+     "market": "Maç Sonucu",
+     "secim": "0",
+     "oran": 3.14,
+     "sinif": "SÜRPRİZ",
+     "karar": "dikkatle oyna",
+     "kisa": "MS0",
+     "gerekce": "Fulham'ın son dört deplasmanı da berabere bitti. Leeds'te Calvert-Lewin dahil üç oyuncu hafta içi idman kaçırdı.",
+     "zayif_yani": "Leeds evindeki son üç maçı kazandı.",
+     "tur": "takim",
+     "ters_bacak": null
+    },
+    {
+     "mac": "Valencia–Espanyol",
+     "lig": "İspanya La Liga",
+     "kickoff_trt": "18:15",
+     "market": "Maç Sonucu",
+     "secim": "2",
+     "oran": 3.05,
+     "sinif": "SÜRPRİZ",
+     "karar": "dikkatle oyna",
+     "kisa": "MS2",
+     "gerekce": "Valencia evindeki son dört maçı kazanamadı, golcüsü Hugo Duro da cezalı. Espanyol altı maçtır yenilmiyor.",
+     "zayif_yani": "Espanyol'un son beş maçının dördü berabere bitti.",
+     "tur": "takim",
+     "ters_bacak": null
+    }
+   ],
+   "bos_siniflar": [],
+   "neye_bakiyoruz": [
+    [
+     "iddaa oranı",
+     "Kâr payını çıkarınca oranın bu seçime verdiği ihtimal. Başlangıç noktamız."
+    ],
+    [
+     "Geçmişte aynı oran",
+     "Oranı buna benzeyen eski maçlarda bu seçim kaç kez tuttu. Kontrol için bakarız, tek başına sebep saymayız."
+    ],
+    [
+     "DataGaffer",
+     "Maç istatistiklerinden hesaplanan ihtimal, takımların iç saha ve deplasman gücü, şut kalitesi."
+    ],
+    [
+     "Form ve aralarındaki maçlar",
+     "Son 5 maç ve iki takımın son karşılaşmaları. Avrupa maçında takımın o kupadaki sonuçları öne geçer."
+    ],
+    [
+     "Haberler, iki takım birlikte",
+     "Sakat ve cezalılar, rotasyon, teknik direktör. Bir takımın eksiği rakibin eksiğiyle birlikte tartılır."
+    ],
+    [
+     "Maçın önemi",
+     "Puan durumu, kupada tur hesabı, takımın bu maça ne kadar ihtiyacı olduğu."
+    ],
+    [
+     "Oran hareketi",
+     "Oran açılıştan beri düştü mü, yükseldi mi."
+    ],
+    [
+     "Bantlar",
+     "Banko 1,20-1,75, Plase 1,76-2,49, Sürpriz 2,50 ve üstü. Her bantta en çok 2 seçim. Sürprizlerin çoğunun tutmaması normaldir."
+    ]
+   ],
+   "bantli": true
+  },
+  {
+   "kod": "hareket",
+   "ad": "Agent Macau",
+   "oneriler": [
+    {
+     "mac": "Mainz–Köln",
+     "lig": "Almanya Bundesliga",
+     "kickoff_trt": "17:30",
+     "market": "Deplasman Alt/Üst 1.5",
+     "secim": "Üst",
+     "oran": 1.97,
+     "sinif": "PLASE",
+     "karar": "dikkatle oyna",
+     "kisa": "DEP 1.5 ÜST",
+     "gerekce": "Köln'ün 2 ve üzeri gol atması 2,24'ten 1,97'ye düştü. Aynı maçta Köln galibiyeti, KG Var, Üst 3.5, ilk yarı Köln ve Üst 2.5 oranları da düştü, hepsi Köln'ün gol bulacağı yönünde.",
+     "zayif_yani": "Hareket eşiğin hemen üstünde (5,1 puan), ikinci okumada geri çekilirse öneri düşer. Köln deplasmanda oynuyor.",
+     "tur": "takim",
+     "ters_bacak": null,
+     "puan": 5.1,
+     "band": "≥5p",
+     "olcum": "16:27"
+    }
+   ],
+   "bos_siniflar": [
+    "BANKO",
+    "SÜRPRİZ"
+   ],
+   "kontrol_saati": "16:22"
+  },
+  {
+   "kod": "x",
+   "ad": "X — @futbolapexx",
+   "oneriler": [],
+   "bos_siniflar": [
+    "BANKO",
+    "PLASE",
+    "SÜRPRİZ"
+   ]
+  }
+ ],
+ "karne": {
+  "satirlar": [
+   {
+    "ad": "Günlük Agent Önerileri",
+    "kapanan": 6,
+    "tuttu": 3,
+    "isabet": 50.0,
+    "acik": 6,
+    "beklenen": 44.0,
+    "fark": 6.0,
+    "fark_pay": 38.1,
+    "fark_eski": 5.9,
+    "siniflar": {
+     "BANKO": {
+      "kapanan": 2,
+      "tuttu": 1,
+      "beklenen": 61.8
+     },
+     "PLASE": {
+      "kapanan": 2,
+      "tuttu": 2,
+      "beklenen": 40.2
+     },
+     "SÜRPRİZ": {
+      "kapanan": 2,
+      "tuttu": 0,
+      "beklenen": 29.9
+     }
+    }
+   },
+   {
+    "ad": "Agent Macau",
+    "kapanan": 326,
+    "tuttu": 184,
+    "isabet": 56.4,
+    "acik": 2,
+    "beklenen": 53.6,
+    "fark": 2.8,
+    "fark_pay": 5.3,
+    "fark_eski": 3.1
+   },
+   {
+    "ad": "X — @futbolapexx",
+    "kapanan": 37,
+    "tuttu": 18,
+    "isabet": 48.6,
+    "acik": 1,
+    "beklenen": 44.1,
+    "fark": 4.5,
+    "fark_pay": 15.9,
+    "fark_eski": 4.5
+   }
+  ],
+  "olcum": [],
+  "dun": {
+   "tarih": "2026-12-18",
+   "satirlar": [
+    {
+     "ad": "Günlük Agent Önerileri",
+     "kapanan": 6,
+     "tuttu": 3,
+     "acik": 0,
+     "oneriler": [
+      {
+       "mac": "Amed Sportif Faaliyetler–Göztepe",
+       "kisa": "KG VAR",
+       "oran": 1.51,
+       "sinif": "BANKO",
+       "skor": "3-0",
+       "sonuc": "L"
+      },
+      {
+       "mac": "Lecce–Inter",
+       "kisa": "2.5 ÜST",
+       "oran": 1.29,
+       "sinif": "BANKO",
+       "skor": "1-5",
+       "sonuc": "W"
+      },
+      {
+       "mac": "Kasımpaşa–Fenerbahçe",
+       "kisa": "İY MS0",
+       "oran": 2.47,
+       "sinif": "PLASE",
+       "skor": "0-0",
+       "sonuc": "W"
+      },
+      {
+       "mac": "Bayern Münih–Werder Bremen",
+       "kisa": "EV 2.5 ALT",
+       "oran": 1.85,
+       "sinif": "PLASE",
+       "skor": "2-0",
+       "sonuc": "W"
+      },
+      {
+       "mac": "Telstar–Willem II",
+       "kisa": "DEP 1.5 ÜST",
+       "oran": 3.09,
+       "sinif": "SÜRPRİZ",
+       "skor": "2-0",
+       "sonuc": "L"
+      },
+      {
+       "mac": "Antwerp–O.H. Leuven",
+       "kisa": "3.5 ÜST",
+       "oran": 2.5,
+       "sinif": "SÜRPRİZ",
+       "skor": "1-0",
+       "sonuc": "L"
+      }
+     ]
+    },
+    {
+     "ad": "Agent Macau",
+     "kapanan": 1,
+     "tuttu": 0,
+     "acik": 0,
+     "oneriler": [
+      {
+       "mac": "Lecce–Inter",
+       "kisa": "KG YOK",
+       "oran": 1.65,
+       "sinif": "BANKO",
+       "skor": "1-5",
+       "sonuc": "L"
+      }
+     ]
+    },
+    {
+     "ad": "X — @futbolapexx",
+     "kapanan": 1,
+     "tuttu": 0,
+     "acik": 0,
+     "oneriler": [
+      {
+       "mac": "Amed Sportif Faaliyetler–Göztepe",
+       "kisa": "2.5 ÜST + KG VAR",
+       "oran": 1.89,
+       "sinif": "PLASE",
+       "skor": "3-0",
+       "sonuc": "L"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "hareket_tablo": {
+  "esik": 7.0,
+  "saatler": [
+   "11:33",
+   "13:22",
+   "16:22"
+  ],
+  "son": "16:22",
+  "son_etiket": "16:22",
+  "limit": 15,
+  "kickoff_son": null,
+  "tablo_filtresi": "Tablolar oranı en az %7 değişen seçimleri gösterir; öneri eşiği puandır.",
+  "aciklama": "Öneri eşiği 5 puan; puanın daha büyük olması daha güçlü sinyal olduğunu göstermedi (2 Kas 2026 ölçümü). Puan, bahsin kazanma ihtimalinin açılıştan bu yana kaç puan arttığıdır; iddaa'nın kâr payı çıkarılarak hesaplanır (ör. ihtimal %50'den %57'ye çıktıysa +7 puan).",
+  "dusen_toplam": 73,
+  "yukselen_toplam": 91,
+  "dusenler": [
+   {
+    "mac": "Leipzig - B. Dortmund",
+    "kickoff": "20:30",
+    "secim": "Ev Üst 2.5",
+    "acilis": "2.68",
+    "simdi": "1.94",
+    "degisim": -27.6,
+    "puan": 12.29,
+    "zirve": -27.6,
+    "zirve_saat": "11:33",
+    "zirve_ayri": false,
+    "sinif": "PLASE",
+    "durum": "SABİT"
+   },
+   {
+    "mac": "FC Arouca - Casa Pia AC",
+    "kickoff": "23:30",
+    "secim": "Deplasman",
+    "acilis": "3.91",
+    "simdi": "3.12",
+    "degisim": -20.2,
+    "puan": 5.55,
+    "zirve": -20.2,
+    "zirve_saat": "13:22",
+    "zirve_ayri": false,
+    "sinif": "SÜRPRİZ",
+    "durum": "SABİT"
+   },
+   {
+    "mac": "Leipzig - B. Dortmund",
+    "kickoff": "20:30",
+    "secim": "Ev sahibi",
+    "acilis": "2",
+    "simdi": "1.62",
+    "degisim": -19.0,
+    "puan": 9.96,
+    "zirve": -21.0,
+    "zirve_saat": "11:33",
+    "zirve_ayri": true,
+    "sinif": "BANKO",
+    "durum": "YAVAŞLADI"
+   },
+   {
+    "mac": "Leipzig - B. Dortmund",
+    "kickoff": "20:30",
+    "secim": "İY Ev",
+    "acilis": "2.4",
+    "simdi": "1.99",
+    "degisim": -17.1,
+    "puan": 7.43,
+    "zirve": -19.2,
+    "zirve_saat": "11:33",
+    "zirve_ayri": true,
+    "sinif": "PLASE",
+    "durum": "SABİT"
+   },
+   {
+    "mac": "Utrecht - Heerenveen",
+    "kickoff": "23:00",
+    "secim": "Alt 1.5",
+    "acilis": "5.24",
+    "simdi": "4.36",
+    "degisim": -16.8,
+    "puan": 3.53,
+    "zirve": -16.8,
+    "zirve_saat": "16:22",
+    "zirve_ayri": false,
+    "sinif": "SÜRPRİZ",
+    "durum": "HIZLANDI"
+   },
+   {
+    "mac": "Fortuna Sittard - Sparta Rotterdam",
+    "kickoff": "20:45",
+    "secim": "Alt 1.5",
+    "acilis": "4.42",
+    "simdi": "3.7",
+    "degisim": -16.3,
+    "puan": 3.73,
+    "zirve": -16.3,
+    "zirve_saat": "13:22",
+    "zirve_ayri": false,
+    "sinif": "SÜRPRİZ",
+    "durum": "SABİT"
+   },
+   {
+    "mac": "AS Roma - Juventus",
+    "kickoff": "22:45",
+    "secim": "Deplasman",
+    "acilis": "3.56",
+    "simdi": "2.99",
+    "degisim": -16.0,
+    "puan": 4.61,
+    "zirve": -16.0,
+    "zirve_saat": "16:22",
+    "zirve_ayri": false,
+    "sinif": "SÜRPRİZ",
+    "durum": "HIZLANDI"
+   },
+   {
+    "mac": "FC Arouca - Casa Pia AC",
+    "kickoff": "23:30",
+    "secim": "İY Deplasman",
+    "acilis": "4.44",
+    "simdi": "3.78",
+    "degisim": -14.9,
+    "puan": 3.41,
+    "zirve": -14.9,
+    "zirve_saat": "13:22",
+    "zirve_ayri": false,
+    "sinif": "SÜRPRİZ",
+    "durum": "SABİT"
+   },
+   {
+    "mac": "Leipzig - B. Dortmund",
+    "kickoff": "20:30",
+    "secim": "Üst 3.5",
+    "acilis": "1.68",
+    "simdi": "1.43",
+    "degisim": -14.9,
+    "puan": 8.87,
+    "zirve": -14.9,
+    "zirve_saat": "16:22",
+    "zirve_ayri": false,
+    "sinif": "BANKO",
+    "durum": "HIZLANDI"
+   },
+   {
+    "mac": "Barcelona - Real Sociedad",
+    "kickoff": "23:00",
+    "secim": "Deplasman",
+    "acilis": "15.25",
+    "simdi": "13.05",
+    "degisim": -14.4,
+    "puan": 0.81,
+    "zirve": -19.3,
+    "zirve_saat": "11:33",
+    "zirve_ayri": true,
+    "sinif": "SÜRPRİZ",
+    "durum": "YAVAŞLADI"
+   },
+   {
+    "mac": "Liverpool - Tottenham",
+    "kickoff": "20:30",
+    "secim": "Dep Üst 1.5",
+    "acilis": "2.51",
+    "simdi": "2.16",
+    "degisim": -13.9,
+    "puan": 5.72,
+    "zirve": -13.9,
+    "zirve_saat": "11:33",
+    "zirve_ayri": false,
+    "sinif": "PLASE",
+    "durum": "SABİT"
+   },
+   {
+    "mac": "Fatih Karagümrük - Bodrum FK",
+    "kickoff": "19:00",
+    "secim": "Deplasman",
+    "acilis": "3.48",
+    "simdi": "3.0",
+    "degisim": -13.8,
+    "puan": 3.81,
+    "zirve": -13.8,
+    "zirve_saat": "11:33",
+    "zirve_ayri": false,
+    "sinif": "SÜRPRİZ",
+    "durum": "SABİT"
+   },
+   {
+    "mac": "AS Roma - Juventus",
+    "kickoff": "22:45",
+    "secim": "İY Deplasman",
+    "acilis": "3.98",
+    "simdi": "3.44",
+    "degisim": -13.6,
+    "puan": 3.38,
+    "zirve": -13.6,
+    "zirve_saat": "16:22",
+    "zirve_ayri": false,
+    "sinif": "SÜRPRİZ",
+    "durum": "HIZLANDI"
+   },
+   {
+    "mac": "AS Roma - Juventus",
+    "kickoff": "22:45",
+    "secim": "Dep Üst 1.5",
+    "acilis": "2.6",
+    "simdi": "2.25",
+    "degisim": -13.5,
+    "puan": 5.03,
+    "zirve": -13.5,
+    "zirve_saat": "16:22",
+    "zirve_ayri": false,
+    "sinif": "PLASE",
+    "durum": "HIZLANDI"
+   },
+   {
+    "mac": "FC Arouca - Casa Pia AC",
+    "kickoff": "23:30",
+    "secim": "ÇŞ X2",
+    "acilis": "1.73",
+    "simdi": "1.5",
+    "degisim": -13.3,
+    "puan": 3.8,
+    "zirve": -13.3,
+    "zirve_saat": "13:22",
+    "zirve_ayri": false,
+    "sinif": "BANKO",
+    "durum": "SABİT"
+   }
+  ],
+  "yukselenler": [
+   {
+    "mac": "Leipzig - B. Dortmund",
+    "kickoff": "20:30",
+    "secim": "Alt 2.5",
+    "acilis": "2.88",
+    "simdi": "3.75",
+    "degisim": 30.2,
+    "puan": -6.74,
+    "zirve": 30.2,
+    "zirve_saat": "16:22",
+    "zirve_ayri": false,
+    "sinif": "SÜRPRİZ",
+    "durum": "HIZLANDI"
+   },
+   {
+    "mac": "Leipzig - B. Dortmund",
+    "kickoff": "20:30",
+    "secim": "Deplasman",
+    "acilis": "2.54",
+    "simdi": "3.25",
+    "degisim": 28.0,
+    "puan": -7.39,
+    "zirve": 35.0,
+    "zirve_saat": "11:33",
+    "zirve_ayri": true,
+    "sinif": "SÜRPRİZ",
+    "durum": "YAVAŞLADI"
+   },
+   {
+    "mac": "Leipzig - B. Dortmund",
+    "kickoff": "20:30",
+    "secim": "Ev Alt 2.5",
+    "acilis": "1.25",
+    "simdi": "1.53",
+    "degisim": 22.4,
+    "puan": -12.29,
+    "zirve": 22.4,
+    "zirve_saat": "13:22",
+    "zirve_ayri": false,
+    "sinif": "BANKO",
+    "durum": "SABİT"
+   },
+   {
+    "mac": "Leipzig - B. Dortmund",
+    "kickoff": "20:30",
+    "secim": "İY Alt 0.5",
+    "acilis": "4.11",
+    "simdi": "5.02",
+    "degisim": 22.1,
+    "puan": -4.2,
+    "zirve": 22.1,
+    "zirve_saat": "16:22",
+    "zirve_ayri": false,
+    "sinif": "SÜRPRİZ",
+    "durum": "HIZLANDI"
+   },
+   {
+    "mac": "Leipzig - B. Dortmund",
+    "kickoff": "20:30",
+    "secim": "Alt 3.5",
+    "acilis": "1.73",
+    "simdi": "2.11",
+    "degisim": 22.0,
+    "puan": -8.87,
+    "zirve": 22.0,
+    "zirve_saat": "16:22",
+    "zirve_ayri": false,
+    "sinif": "PLASE",
+    "durum": "HIZLANDI"
+   },
+   {
+    "mac": "Manchester City - Hull City",
+    "kickoff": "18:00",
+    "secim": "Dep Üst 1.5",
+    "acilis": "4.06",
+    "simdi": "4.92",
+    "degisim": 21.2,
+    "puan": -4.12,
+    "zirve": 21.7,
+    "zirve_saat": "11:33",
+    "zirve_ayri": true,
+    "sinif": "SÜRPRİZ",
+    "durum": "HIZLANDI"
+   },
+   {
+    "mac": "Leipzig - B. Dortmund",
+    "kickoff": "20:30",
+    "secim": "ÇŞ X2",
+    "acilis": "1.48",
+    "simdi": "1.78",
+    "degisim": 20.3,
+    "puan": -4.86,
+    "zirve": 23.6,
+    "zirve_saat": "11:33",
+    "zirve_ayri": true,
+    "sinif": "PLASE",
+    "durum": "YAVAŞLADI"
+   },
+   {
+    "mac": "Liverpool - Tottenham",
+    "kickoff": "20:30",
+    "secim": "Alt 1.5",
+    "acilis": "4.28",
+    "simdi": "5.1",
+    "degisim": 19.2,
+    "puan": -3.46,
+    "zirve": 19.2,
+    "zirve_saat": "16:22",
+    "zirve_ayri": false,
+    "sinif": "SÜRPRİZ",
+    "durum": "HIZLANDI"
+   },
+   {
+    "mac": "Manchester City - Hull City",
+    "kickoff": "18:00",
+    "secim": "Deplasman",
+    "acilis": "9.06",
+    "simdi": "10.75",
+    "degisim": 18.7,
+    "puan": -1.49,
+    "zirve": 23.6,
+    "zirve_saat": "11:33",
+    "zirve_ayri": true,
+    "sinif": "SÜRPRİZ",
+    "durum": "YAVAŞLADI"
+   },
+   {
+    "mac": "FC Arouca - Casa Pia AC",
+    "kickoff": "23:30",
+    "secim": "Ev sahibi",
+    "acilis": "1.66",
+    "simdi": "1.95",
+    "degisim": 17.5,
+    "puan": -7.63,
+    "zirve": 17.5,
+    "zirve_saat": "13:22",
+    "zirve_ayri": false,
+    "sinif": "PLASE",
+    "durum": "SABİT"
+   },
+   {
+    "mac": "Leipzig - B. Dortmund",
+    "kickoff": "20:30",
+    "secim": "İY Deplasman",
+    "acilis": "2.91",
+    "simdi": "3.41",
+    "degisim": 17.2,
+    "puan": -4.24,
+    "zirve": 22.3,
+    "zirve_saat": "11:33",
+    "zirve_ayri": true,
+    "sinif": "SÜRPRİZ",
+    "durum": "YAVAŞLADI"
+   },
+   {
+    "mac": "Augsburg - Paderborn",
+    "kickoff": "17:30",
+    "secim": "Deplasman",
+    "acilis": "4.14",
+    "simdi": "4.85",
+    "degisim": 17.1,
+    "puan": -2.92,
+    "zirve": 17.1,
+    "zirve_saat": "16:22",
+    "zirve_ayri": false,
+    "sinif": "SÜRPRİZ",
+    "durum": "HIZLANDI"
+   },
+   {
+    "mac": "FC Arouca - Casa Pia AC",
+    "kickoff": "23:30",
+    "secim": "Ev Üst 1.5",
+    "acilis": "1.75",
+    "simdi": "2.05",
+    "degisim": 17.1,
+    "puan": -7.07,
+    "zirve": 17.1,
+    "zirve_saat": "13:22",
+    "zirve_ayri": false,
+    "sinif": "PLASE",
+    "durum": "SABİT"
+   },
+   {
+    "mac": "Fortuna Sittard - Sparta Rotterdam",
+    "kickoff": "20:45",
+    "secim": "Üst 3.5",
+    "acilis": "2.24",
+    "simdi": "2.62",
+    "degisim": 17.0,
+    "puan": -5.47,
+    "zirve": 17.0,
+    "zirve_saat": "13:22",
+    "zirve_ayri": false,
+    "sinif": "SÜRPRİZ",
+    "durum": "SABİT"
+   },
+   {
+    "mac": "FC Arouca - Casa Pia AC",
+    "kickoff": "23:30",
+    "secim": "İY Ev",
+    "acilis": "2.21",
+    "simdi": "2.58",
+    "degisim": 16.7,
+    "puan": -5.47,
+    "zirve": 16.7,
+    "zirve_saat": "13:22",
+    "zirve_ayri": false,
+    "sinif": "SÜRPRİZ",
+    "durum": "SABİT"
+   }
+  ],
+  "aday_esigi_puan": 5.0,
+  "adaylar": [
+   {
+    "mac": "Leipzig - B. Dortmund",
+    "kickoff": "20:30",
+    "secim": "Ev Üst 2.5",
+    "acilis": "2.68",
+    "simdi": "1.94",
+    "puan": 12.29,
+    "band": "≥5p",
+    "sinif": "PLASE",
+    "degisim": -27.6,
+    "cekim": "16:22",
+    "ayni_macta_dusen": [
+     {
+      "secim": "Ev sahibi",
+      "puan": 9.96
+     },
+     {
+      "secim": "Üst 3.5",
+      "puan": 8.87
+     },
+     {
+      "secim": "İY Ev",
+      "puan": 7.43
+     },
+     {
+      "secim": "Üst 2.5",
+      "puan": 6.74
+     },
+     {
+      "secim": "İY Üst 1.5",
+      "puan": 6.37
+     },
+     {
+      "secim": "İY Üst 0.5",
+      "puan": 4.2
+     },
+     {
+      "secim": "İY KG Var",
+      "puan": 4.04
+     },
+     {
+      "secim": "KG Var",
+      "puan": 3.99
+     }
+    ]
+   },
+   {
+    "mac": "Leipzig - B. Dortmund",
+    "kickoff": "20:30",
+    "secim": "Ev sahibi",
+    "acilis": "2",
+    "simdi": "1.62",
+    "puan": 9.96,
+    "band": "≥5p",
+    "sinif": "BANKO",
+    "degisim": -19.0,
+    "cekim": "16:22",
+    "ayni_macta_dusen": [
+     {
+      "secim": "Ev Üst 2.5",
+      "puan": 12.29
+     },
+     {
+      "secim": "Üst 3.5",
+      "puan": 8.87
+     },
+     {
+      "secim": "İY Ev",
+      "puan": 7.43
+     },
+     {
+      "secim": "Üst 2.5",
+      "puan": 6.74
+     },
+     {
+      "secim": "İY Üst 1.5",
+      "puan": 6.37
+     },
+     {
+      "secim": "İY Üst 0.5",
+      "puan": 4.2
+     },
+     {
+      "secim": "İY KG Var",
+      "puan": 4.04
+     },
+     {
+      "secim": "KG Var",
+      "puan": 3.99
+     }
+    ]
+   },
+   {
+    "mac": "Leipzig - B. Dortmund",
+    "kickoff": "20:30",
+    "secim": "Üst 3.5",
+    "acilis": "1.68",
+    "simdi": "1.43",
+    "puan": 8.87,
+    "band": "≥5p",
+    "sinif": "BANKO",
+    "degisim": -14.9,
+    "cekim": "16:22",
+    "ayni_macta_dusen": [
+     {
+      "secim": "Ev Üst 2.5",
+      "puan": 12.29
+     },
+     {
+      "secim": "Ev sahibi",
+      "puan": 9.96
+     },
+     {
+      "secim": "İY Ev",
+      "puan": 7.43
+     },
+     {
+      "secim": "Üst 2.5",
+      "puan": 6.74
+     },
+     {
+      "secim": "İY Üst 1.5",
+      "puan": 6.37
+     },
+     {
+      "secim": "İY Üst 0.5",
+      "puan": 4.2
+     },
+     {
+      "secim": "İY KG Var",
+      "puan": 4.04
+     },
+     {
+      "secim": "KG Var",
+      "puan": 3.99
+     }
+    ]
+   },
+   {
+    "mac": "Leipzig - B. Dortmund",
+    "kickoff": "20:30",
+    "secim": "İY Ev",
+    "acilis": "2.4",
+    "simdi": "1.99",
+    "puan": 7.43,
+    "band": "≥5p",
+    "sinif": "PLASE",
+    "degisim": -17.1,
+    "cekim": "16:22",
+    "ayni_macta_dusen": [
+     {
+      "secim": "Ev Üst 2.5",
+      "puan": 12.29
+     },
+     {
+      "secim": "Ev sahibi",
+      "puan": 9.96
+     },
+     {
+      "secim": "Üst 3.5",
+      "puan": 8.87
+     },
+     {
+      "secim": "Üst 2.5",
+      "puan": 6.74
+     },
+     {
+      "secim": "İY Üst 1.5",
+      "puan": 6.37
+     },
+     {
+      "secim": "İY Üst 0.5",
+      "puan": 4.2
+     },
+     {
+      "secim": "İY KG Var",
+      "puan": 4.04
+     },
+     {
+      "secim": "KG Var",
+      "puan": 3.99
+     }
+    ]
+   },
+   {
+    "mac": "FC Arouca - Casa Pia AC",
+    "kickoff": "23:30",
+    "secim": "Ev Alt 1.5",
+    "acilis": "1.67",
+    "simdi": "1.47",
+    "puan": 7.07,
+    "band": "≥5p",
+    "sinif": "BANKO",
+    "degisim": -12.0,
+    "cekim": "16:22",
+    "ayni_macta_dusen": [
+     {
+      "secim": "Deplasman",
+      "puan": 5.55
+     },
+     {
+      "secim": "ÇŞ X2",
+      "puan": 3.8
+     },
+     {
+      "secim": "İY Deplasman",
+      "puan": 3.41
+     },
+     {
+      "secim": "Alt 2.5",
+      "puan": 3.17
+     },
+     {
+      "secim": "Dep Üst 1.5",
+      "puan": 3.03
+     },
+     {
+      "secim": "Alt 3.5",
+      "puan": 2.91
+     },
+     {
+      "secim": "Alt 1.5",
+      "puan": 2.46
+     },
+     {
+      "secim": "İY Alt 1.5",
+      "puan": 2.26
+     }
+    ]
+   },
+   {
+    "mac": "Leipzig - B. Dortmund",
+    "kickoff": "20:30",
+    "secim": "Üst 2.5",
+    "acilis": "1.21",
+    "simdi": "1.11",
+    "puan": 6.74,
+    "band": "≥5p",
+    "sinif": "BANKO",
+    "degisim": -8.3,
+    "cekim": "16:22",
+    "ayni_macta_dusen": [
+     {
+      "secim": "Ev Üst 2.5",
+      "puan": 12.29
+     },
+     {
+      "secim": "Ev sahibi",
+      "puan": 9.96
+     },
+     {
+      "secim": "Üst 3.5",
+      "puan": 8.87
+     },
+     {
+      "secim": "İY Ev",
+      "puan": 7.43
+     },
+     {
+      "secim": "İY Üst 1.5",
+      "puan": 6.37
+     },
+     {
+      "secim": "İY Üst 0.5",
+      "puan": 4.2
+     },
+     {
+      "secim": "İY KG Var",
+      "puan": 4.04
+     },
+     {
+      "secim": "KG Var",
+      "puan": 3.99
+     }
+    ]
+   },
+   {
+    "mac": "Leipzig - B. Dortmund",
+    "kickoff": "20:30",
+    "secim": "İY Üst 1.5",
+    "acilis": "1.75",
+    "simdi": "1.55",
+    "puan": 6.37,
+    "band": "≥5p",
+    "sinif": "BANKO",
+    "degisim": -11.4,
+    "cekim": "16:22",
+    "ayni_macta_dusen": [
+     {
+      "secim": "Ev Üst 2.5",
+      "puan": 12.29
+     },
+     {
+      "secim": "Ev sahibi",
+      "puan": 9.96
+     },
+     {
+      "secim": "Üst 3.5",
+      "puan": 8.87
+     },
+     {
+      "secim": "İY Ev",
+      "puan": 7.43
+     },
+     {
+      "secim": "Üst 2.5",
+      "puan": 6.74
+     },
+     {
+      "secim": "İY Üst 0.5",
+      "puan": 4.2
+     },
+     {
+      "secim": "İY KG Var",
+      "puan": 4.04
+     },
+     {
+      "secim": "KG Var",
+      "puan": 3.99
+     }
+    ]
+   },
+   {
+    "mac": "Utrecht - Heerenveen",
+    "kickoff": "23:00",
+    "secim": "Dep Alt 1.5",
+    "acilis": "1.86",
+    "simdi": "1.65",
+    "puan": 5.96,
+    "band": "≥5p",
+    "sinif": "BANKO",
+    "degisim": -11.3,
+    "cekim": "16:22",
+    "ayni_macta_dusen": [
+     {
+      "secim": "Alt 3.5",
+      "puan": 5.8
+     },
+     {
+      "secim": "Alt 2.5",
+      "puan": 5.32
+     },
+     {
+      "secim": "İY Alt 1.5",
+      "puan": 3.92
+     },
+     {
+      "secim": "KG Yok",
+      "puan": 3.9
+     },
+     {
+      "secim": "Alt 1.5",
+      "puan": 3.53
+     },
+     {
+      "secim": "İY KG Yok",
+      "puan": 2.86
+     },
+     {
+      "secim": "İY Alt 0.5",
+      "puan": 2.79
+     },
+     {
+      "secim": "Ev Alt 1.5",
+      "puan": 2.54
+     }
+    ]
+   },
+   {
+    "mac": "Utrecht - Heerenveen",
+    "kickoff": "23:00",
+    "secim": "Alt 3.5",
+    "acilis": "1.51",
+    "simdi": "1.37",
+    "puan": 5.8,
+    "band": "≥5p",
+    "sinif": "BANKO",
+    "degisim": -9.3,
+    "cekim": "16:22",
+    "ayni_macta_dusen": [
+     {
+      "secim": "Dep Alt 1.5",
+      "puan": 5.96
+     },
+     {
+      "secim": "Alt 2.5",
+      "puan": 5.32
+     },
+     {
+      "secim": "İY Alt 1.5",
+      "puan": 3.92
+     },
+     {
+      "secim": "KG Yok",
+      "puan": 3.9
+     },
+     {
+      "secim": "Alt 1.5",
+      "puan": 3.53
+     },
+     {
+      "secim": "İY KG Yok",
+      "puan": 2.86
+     },
+     {
+      "secim": "İY Alt 0.5",
+      "puan": 2.79
+     },
+     {
+      "secim": "Ev Alt 1.5",
+      "puan": 2.54
+     }
+    ]
+   },
+   {
+    "mac": "Fortuna Sittard - Sparta Rotterdam",
+    "kickoff": "20:45",
+    "secim": "Alt 2.5",
+    "acilis": "2.09",
+    "simdi": "1.84",
+    "puan": 5.72,
+    "band": "≥5p",
+    "sinif": "PLASE",
+    "degisim": -12.0,
+    "cekim": "16:22",
+    "ayni_macta_dusen": [
+     {
+      "secim": "Alt 3.5",
+      "puan": 5.47
+     },
+     {
+      "secim": "KG Yok",
+      "puan": 4.52
+     },
+     {
+      "secim": "Ev Alt 1.5",
+      "puan": 4.47
+     },
+     {
+      "secim": "Dep Alt 1.5",
+      "puan": 4.04
+     },
+     {
+      "secim": "İY Alt 1.5",
+      "puan": 3.8
+     },
+     {
+      "secim": "Alt 1.5",
+      "puan": 3.73
+     },
+     {
+      "secim": "İY Alt 0.5",
+      "puan": 2.98
+     },
+     {
+      "secim": "İY KG Yok",
+      "puan": 2.61
+     }
+    ]
+   },
+   {
+    "mac": "Liverpool - Tottenham",
+    "kickoff": "20:30",
+    "secim": "Dep Üst 1.5",
+    "acilis": "2.51",
+    "simdi": "2.16",
+    "puan": 5.72,
+    "band": "≥5p",
+    "sinif": "PLASE",
+    "degisim": -13.9,
+    "cekim": "16:22",
+    "ayni_macta_dusen": [
+     {
+      "secim": "Üst 3.5",
+      "puan": 5.7
+     },
+     {
+      "secim": "Üst 2.5",
+      "puan": 5.01
+     },
+     {
+      "secim": "KG Var",
+      "puan": 4.67
+     },
+     {
+      "secim": "İY Üst 1.5",
+      "puan": 3.87
+     },
+     {
+      "secim": "Üst 1.5",
+      "puan": 3.46
+     },
+     {
+      "secim": "İY KG Var",
+      "puan": 2.93
+     },
+     {
+      "secim": "İY Üst 0.5",
+      "puan": 2.69
+     },
+     {
+      "secim": "Ev Üst 1.5",
+      "puan": 2.51
+     }
+    ]
+   },
+   {
+    "mac": "Liverpool - Tottenham",
+    "kickoff": "20:30",
+    "secim": "Üst 3.5",
+    "acilis": "2.3",
+    "simdi": "2.0",
+    "puan": 5.7,
+    "band": "≥5p",
+    "sinif": "PLASE",
+    "degisim": -13.0,
+    "cekim": "16:22",
+    "ayni_macta_dusen": [
+     {
+      "secim": "Dep Üst 1.5",
+      "puan": 5.72
+     },
+     {
+      "secim": "Üst 2.5",
+      "puan": 5.01
+     },
+     {
+      "secim": "KG Var",
+      "puan": 4.67
+     },
+     {
+      "secim": "İY Üst 1.5",
+      "puan": 3.87
+     },
+     {
+      "secim": "Üst 1.5",
+      "puan": 3.46
+     },
+     {
+      "secim": "İY KG Var",
+      "puan": 2.93
+     },
+     {
+      "secim": "İY Üst 0.5",
+      "puan": 2.69
+     },
+     {
+      "secim": "Ev Üst 1.5",
+      "puan": 2.51
+     }
+    ]
+   },
+   {
+    "mac": "FC Arouca - Casa Pia AC",
+    "kickoff": "23:30",
+    "secim": "Deplasman",
+    "acilis": "3.91",
+    "simdi": "3.12",
+    "puan": 5.55,
+    "band": "≥5p",
+    "sinif": "SÜRPRİZ",
+    "degisim": -20.2,
+    "cekim": "16:22",
+    "ayni_macta_dusen": [
+     {
+      "secim": "Ev Alt 1.5",
+      "puan": 7.07
+     },
+     {
+      "secim": "ÇŞ X2",
+      "puan": 3.8
+     },
+     {
+      "secim": "İY Deplasman",
+      "puan": 3.41
+     },
+     {
+      "secim": "Alt 2.5",
+      "puan": 3.17
+     },
+     {
+      "secim": "Dep Üst 1.5",
+      "puan": 3.03
+     },
+     {
+      "secim": "Alt 3.5",
+      "puan": 2.91
+     },
+     {
+      "secim": "Alt 1.5",
+      "puan": 2.46
+     },
+     {
+      "secim": "İY Alt 1.5",
+      "puan": 2.26
+     }
+    ]
+   },
+   {
+    "mac": "Fortuna Sittard - Sparta Rotterdam",
+    "kickoff": "20:45",
+    "secim": "Alt 3.5",
+    "acilis": "1.38",
+    "simdi": "1.27",
+    "puan": 5.47,
+    "band": "≥5p",
+    "sinif": "BANKO",
+    "degisim": -8.0,
+    "cekim": "16:22",
+    "ayni_macta_dusen": [
+     {
+      "secim": "Alt 2.5",
+      "puan": 5.72
+     },
+     {
+      "secim": "KG Yok",
+      "puan": 4.52
+     },
+     {
+      "secim": "Ev Alt 1.5",
+      "puan": 4.47
+     },
+     {
+      "secim": "Dep Alt 1.5",
+      "puan": 4.04
+     },
+     {
+      "secim": "İY Alt 1.5",
+      "puan": 3.8
+     },
+     {
+      "secim": "Alt 1.5",
+      "puan": 3.73
+     },
+     {
+      "secim": "İY Alt 0.5",
+      "puan": 2.98
+     },
+     {
+      "secim": "İY KG Yok",
+      "puan": 2.61
+     }
+    ]
+   },
+   {
+    "mac": "Utrecht - Heerenveen",
+    "kickoff": "23:00",
+    "secim": "Alt 2.5",
+    "acilis": "2.39",
+    "simdi": "2.08",
+    "puan": 5.32,
+    "band": "≥5p",
+    "sinif": "PLASE",
+    "degisim": -13.0,
+    "cekim": "16:22",
+    "ayni_macta_dusen": [
+     {
+      "secim": "Dep Alt 1.5",
+      "puan": 5.96
+     },
+     {
+      "secim": "Alt 3.5",
+      "puan": 5.8
+     },
+     {
+      "secim": "İY Alt 1.5",
+      "puan": 3.92
+     },
+     {
+      "secim": "KG Yok",
+      "puan": 3.9
+     },
+     {
+      "secim": "Alt 1.5",
+      "puan": 3.53
+     },
+     {
+      "secim": "İY KG Yok",
+      "puan": 2.86
+     },
+     {
+      "secim": "İY Alt 0.5",
+      "puan": 2.79
+     },
+     {
+      "secim": "Ev Alt 1.5",
+      "puan": 2.54
+     }
+    ]
+   },
+   {
+    "mac": "Cercle Brugge - Zulte Waregem",
+    "kickoff": "20:15",
+    "secim": "Dep Üst 1.5",
+    "acilis": "2.17",
+    "simdi": "1.92",
+    "puan": 5.12,
+    "band": "≥5p",
+    "sinif": "PLASE",
+    "degisim": -11.5,
+    "cekim": "16:22",
+    "ayni_macta_dusen": [
+     {
+      "secim": "Deplasman",
+      "puan": 4.49
+     },
+     {
+      "secim": "İY Deplasman",
+      "puan": 3.43
+     },
+     {
+      "secim": "Üst 3.5",
+      "puan": 2.61
+     },
+     {
+      "secim": "Üst 2.5",
+      "puan": 2.53
+     },
+     {
+      "secim": "KG Var",
+      "puan": 2.36
+     },
+     {
+      "secim": "ÇŞ X2",
+      "puan": 2.01
+     },
+     {
+      "secim": "Üst 1.5",
+      "puan": 1.87
+     },
+     {
+      "secim": "İY Üst 1.5",
+      "puan": 1.83
+     }
+    ]
+   },
+   {
+    "mac": "Mainz - Köln",
+    "kickoff": "17:30",
+    "secim": "Dep Üst 1.5",
+    "acilis": "2.24",
+    "simdi": "1.97",
+    "puan": 5.11,
+    "band": "≥5p",
+    "sinif": "PLASE",
+    "degisim": -12.1,
+    "cekim": "16:22",
+    "ayni_macta_dusen": [
+     {
+      "secim": "Deplasman",
+      "puan": 3.78
+     },
+     {
+      "secim": "KG Var",
+      "puan": 2.92
+     },
+     {
+      "secim": "Üst 3.5",
+      "puan": 2.8
+     },
+     {
+      "secim": "İY Deplasman",
+      "puan": 2.76
+     },
+     {
+      "secim": "Üst 2.5",
+      "puan": 2.42
+     },
+     {
+      "secim": "ÇŞ X2",
+      "puan": 1.84
+     },
+     {
+      "secim": "İY KG Var",
+      "puan": 1.84
+     },
+     {
+      "secim": "İY Üst 1.5",
+      "puan": 1.75
+     }
+    ]
+   },
+   {
+    "mac": "AS Roma - Juventus",
+    "kickoff": "22:45",
+    "secim": "Dep Üst 1.5",
+    "acilis": "2.6",
+    "simdi": "2.25",
+    "puan": 5.03,
+    "band": "≥5p",
+    "sinif": "PLASE",
+    "degisim": -13.5,
+    "cekim": "16:22",
+    "ayni_macta_dusen": [
+     {
+      "secim": "Deplasman",
+      "puan": 4.61
+     },
+     {
+      "secim": "İY Deplasman",
+      "puan": 3.38
+     },
+     {
+      "secim": "ÇŞ X2",
+      "puan": 2.83
+     },
+     {
+      "secim": "Ev Alt 1.5",
+      "puan": 2.63
+     },
+     {
+      "secim": "KG Var",
+      "puan": 2.39
+     },
+     {
+      "secim": "İY KG Var",
+      "puan": 1.21
+     },
+     {
+      "secim": "Üst 2.5",
+      "puan": 1.15
+     },
+     {
+      "secim": "Üst 3.5",
+      "puan": 1.1
+     }
+    ]
+   },
+   {
+    "mac": "Liverpool - Tottenham",
+    "kickoff": "20:30",
+    "secim": "Üst 2.5",
+    "acilis": "1.46",
+    "simdi": "1.35",
+    "puan": 5.01,
+    "band": "≥5p",
+    "sinif": "BANKO",
+    "degisim": -7.5,
+    "cekim": "16:22",
+    "ayni_macta_dusen": [
+     {
+      "secim": "Dep Üst 1.5",
+      "puan": 5.72
+     },
+     {
+      "secim": "Üst 3.5",
+      "puan": 5.7
+     },
+     {
+      "secim": "KG Var",
+      "puan": 4.67
+     },
+     {
+      "secim": "İY Üst 1.5",
+      "puan": 3.87
+     },
+     {
+      "secim": "Üst 1.5",
+      "puan": 3.46
+     },
+     {
+      "secim": "İY KG Var",
+      "puan": 2.93
+     },
+     {
+      "secim": "İY Üst 0.5",
+      "puan": 2.69
+     },
+     {
+      "secim": "Ev Üst 1.5",
+      "puan": 2.51
+     }
+    ]
+   }
+  ]
+ },
+ "pencere": {
+  "tur": "16:15",
+  "kickoff_son": "20:00",
+  "metin": "Pencere: 20:00'ye kadar başlayan maçlar"
+ },
+ "ortak": [],
+ "datagaffer_100": {
+  "kaldirildi": true,
+  "kayitlar": [],
+  "okunan_takim": 0
+ }
+}
