@@ -1,0 +1,787 @@
+{
+ "surum": "2.0",
+ "tarih": "2026-12-26",
+ "uretim_zamani": "2026-12-26T21:23:00+03:00",
+ "baslik": "Agent Önerileri",
+ "ozet": "21:15 turu. 3 maçın oranı izlendi. Günlük Agent Önerileri: 6 öneri kilitli, başlamamış 1. Agent Macau: 0 öneri. X: 0 açık tercih.",
+ "bacaklar": [
+  {
+   "kod": "alti",
+   "ad": "Günlük Agent Önerileri",
+   "alt_baslik": "2 Banko, 2 Plase, 2 Sürpriz",
+   "oneriler": [
+    {
+     "mac": "Standard Liege–Union Saint Gilloise",
+     "lig": "Belçika Pro Lig",
+     "kickoff_trt": "22:45",
+     "market": "Deplasman Alt/Üst 1.5",
+     "secim": "Üst",
+     "oran": 1.41,
+     "sinif": "BANKO",
+     "karar": "dikkatle oyna",
+     "kisa": "DEP 1.5 ÜST",
+     "gerekce": "Lider Union bu sezon 11 resmî deplasman maçının 10'unda en az iki gol attı, Mechelen'den iki hafta önce 4-0 ile döndü. Hocası neredeyse bütün kadronun hazır olduğunu söylüyor. Standard ise üç maç üst üste kaybetti, iki santrforu birden yok ve savunmanın ortasında Karamoko şüpheli.",
+     "zayif_yani": "Standard kendi sahasında az gol yiyor: ligdeki 8 iç saha maçının 6'sında en çok bir gol gördü ve Club Brugge'ü 3-1 yendi.",
+     "tur": "takim",
+     "ters_bacak": null
+    }
+   ],
+   "bos_siniflar": [],
+   "neye_bakiyoruz": [
+    [
+     "iddaa oranı",
+     "Kâr payını çıkarınca oranın bu seçime verdiği ihtimal. Başlangıç noktamız."
+    ],
+    [
+     "Geçmişte aynı oran",
+     "Oranı buna benzeyen eski maçlarda bu seçim kaç kez tuttu. Kontrol için bakarız, tek başına sebep saymayız."
+    ],
+    [
+     "DataGaffer",
+     "Maç istatistiklerinden hesaplanan ihtimal, takımların iç saha ve deplasman gücü, şut kalitesi."
+    ],
+    [
+     "Form ve aralarındaki maçlar",
+     "Son 5 maç ve iki takımın son karşılaşmaları. Avrupa maçında takımın o kupadaki sonuçları öne geçer."
+    ],
+    [
+     "Haberler, iki takım birlikte",
+     "Sakat ve cezalılar, rotasyon, teknik direktör. Bir takımın eksiği rakibin eksiğiyle birlikte tartılır."
+    ],
+    [
+     "Maçın önemi",
+     "Puan durumu, kupada tur hesabı, takımın bu maça ne kadar ihtiyacı olduğu."
+    ],
+    [
+     "Oran hareketi",
+     "Oran açılıştan beri düştü mü, yükseldi mi."
+    ],
+    [
+     "Bantlar",
+     "Banko 1,35-1,59, Plase 1,60-2,25, Sürpriz 2,26 ve üstü. Her bantta en çok 2 seçim. Sürprizlerin çoğunun tutmaması normaldir."
+    ]
+   ],
+   "bantli": true
+  },
+  {
+   "kod": "hareket",
+   "ad": "Agent Macau",
+   "oneriler": [],
+   "bos_siniflar": [
+    "BANKO",
+    "PLASE",
+    "SÜRPRİZ"
+   ],
+   "kontrol_saati": "21:22"
+  },
+  {
+   "kod": "x",
+   "ad": "X — @futbolapexx",
+   "oneriler": [],
+   "bos_siniflar": [
+    "BANKO",
+    "PLASE",
+    "SÜRPRİZ"
+   ]
+  }
+ ],
+ "karne": {
+  "satirlar": [
+   {
+    "ad": "Günlük Agent Önerileri",
+    "kapanan": 27,
+    "tuttu": 12,
+    "isabet": 44.4,
+    "acik": 6,
+    "beklenen": 45.3,
+    "fark": -0.9,
+    "fark_pay": 17.9,
+    "fark_eski": -0.9,
+    "siniflar": {
+     "BANKO": {
+      "kapanan": 10,
+      "tuttu": 6,
+      "beklenen": 62.6
+     },
+     "PLASE": {
+      "kapanan": 9,
+      "tuttu": 5,
+      "beklenen": 41.4
+     },
+     "SÜRPRİZ": {
+      "kapanan": 8,
+      "tuttu": 1,
+      "beklenen": 28.2
+     }
+    }
+   },
+   {
+    "ad": "Agent Macau",
+    "kapanan": 342,
+    "tuttu": 192,
+    "isabet": 56.1,
+    "acik": 0,
+    "beklenen": 53.4,
+    "fark": 2.7,
+    "fark_pay": 5.2,
+    "fark_eski": 3.0
+   },
+   {
+    "ad": "X — @futbolapexx",
+    "kapanan": 40,
+    "tuttu": 19,
+    "isabet": 47.5,
+    "acik": 1,
+    "beklenen": 44.2,
+    "fark": 3.3,
+    "fark_pay": 15.3,
+    "fark_eski": 3.3
+   }
+  ],
+  "olcum": []
+ },
+ "grup": {
+  "yorumlar": {
+   "my2qf6alafzt": {
+    "mac": "Aston Villa - Leeds United",
+    "secim": "0",
+    "oran": 3.13,
+    "etiket": "çekinceli",
+    "mac_yorumu": "İki orta saha da dağınık: Villa'da João Gomes cezalı, Onana ve Goretzka sakat. Leeds'te kaptan Ampadu cezalı, Stach'ın oynaması çok zor. Villa evindeki son dört lig maçının üçünde berabere kaldı, Emery de evde özgüven eksikliğinden söz etti. Leeds 16 maçta 12 gol yedi, son deplasmanında Anfield'dan 0-0 ile çıktı.",
+    "bahis_yorumu": "Okuma mantıklı, Villa evindeki sekiz lig maçının dördünde berabere kaldı. Çekince Leeds'in eksikleri: Ampadu'ya Stach ve sol bek Gudmundsson da eklenirse o sağlam savunma bozulur. Agent on birleri görmeden girmezdi.",
+    "yazildi": "2026-12-25T11:37+03:00"
+   },
+   "my2qduoppvqu": {
+    "mac": "Fulham - Brighton",
+    "secim": "2",
+    "oran": 1.7,
+    "etiket": "çekinceli",
+    "mac_yorumu": "Fulham'ın sol tarafı boşaldı: Robinson cezalı, yedeği Sessegnon sakat, orta sahadan Shea Charles da cezalı. Ligde sekiz maçtır kazanamıyor. Brighton 16 maçta 11 gol yedi ama son üç lig deplasmanında gol atamadı: Hull 0-2, Bournemouth 0-0, Nottingham 0-0. Savunmada Dunk yok.",
+    "bahis_yorumu": "Yön doğru, Ipswich'e iki gol atan Diego Gómez tam o boşalan kanada oynuyor. Çekince Brighton'ın deplasmandaki gol kısırlığı: 1,70, evindeki 4-0'ın havasını fiyatlıyor. Agent bu maçta Brighton'ı beraberlik korumalı düşünürdü.",
+    "yazildi": "2026-12-25T11:37+03:00"
+   },
+   "my2q1jcmjrsv": {
+    "mac": "Tottenham - Bournemouth",
+    "secim": "Var",
+    "oran": 1.46,
+    "etiket": "çekinceli",
+    "mac_yorumu": "Bournemouth bu sezon yedi lig deplasmanının hepsinde gol attı, altısında da yedi. Tottenham son dört lig maçında kalesini kapatamadı. Diğer yanda Tottenham'ın hücumu eksik: Savio, Simons, Odobert ve Mudryk yok, Solanke ligde iki golde. Bournemouth da son dört lig maçında yalnız iki gol buldu.",
+    "bahis_yorumu": "Agent de VAR'a yakın ama yarım gönülle. Bournemouth'un deplasman karnesi bahsi taşıyor, Tottenham'ın evindeki sekiz lig maçının ise yalnız dördünde iki takım da gol attı. İki formsuz hücum için 1,46 dar bir oran.",
+    "yazildi": "2026-12-25T11:37+03:00"
+   },
+   "my2pycyjy1wd": {
+    "mac": "Ipswich Town - Brentford",
+    "secim": "2",
+    "oran": 1.5,
+    "etiket": "çekinceli",
+    "mac_yorumu": "Ipswich 20 Aralık'ta O'Neil'ı gönderdi, Anthony Barry görüşmeleri Noel arifesinde koptu. Takımı ilk kez yardımcı antrenör Sone Aluko çıkarıyor, kadro hastalıktan yeni toparlanıyor. Ligde son dört maçını kaybetti. Brentford'da kaleci Kelleher cezalı, yerine Valdimarsson bu sezon ligde ilk kez on birde başlaması bekleniyor.",
+    "bahis_yorumu": "Yön doğru, Ipswich on lig maçıdır kazanamıyor. Gözden kaçan taraf Brentford'un deplasmanı: yedi maçta iki galibiyet, dört beraberlik. İki galibiyet de son iki deplasmanda geldi. Yeni kaleci ve yeni hocayla ilk maç da eklenince 1,50 rahat bir banko değil.",
+    "yazildi": "2026-12-25T11:37+03:00"
+   },
+   "my2q03ljh97p": {
+    "mac": "Hull City - Liverpool",
+    "secim": "2 ve Alt",
+    "oran": 2.32,
+    "etiket": "önermezdi",
+    "mac_yorumu": "Hull ligde evinde yenilmedi: üç galibiyet, beş beraberlik, Manchester United, Brighton ve Tottenham'a 2-0. Bu kez bekleri dökülüyor, Coyle, Targett ve Stroud yok, Giles şüpheli, golcü McBurnie sakat. Liverpool'da Araujo cezalı, Van Dijk dizinden şüpheli, Gravenberch'in oynaması zor.",
+    "bahis_yorumu": "4 gol çıkmaz okuması tutarlı, Hull'ın evindeki sekiz lig maçının altısı en çok üç golle bitti. Zayıf bacak Liverpool galibiyeti: stoperi eksik bir takım, sezonun evinde yenilmeyen ekibine gidiyor. Agent yalnız Alt 3,5 bacağına bakardı.",
+    "yazildi": "2026-12-25T11:37+03:00"
+   },
+   "my2qhqpc32cx": {
+    "mac": "Newcastle United - Manchester City",
+    "secim": "1",
+    "oran": 1.94,
+    "etiket": "önerirdi",
+    "mac_yorumu": "Ligde 16 maçta Newcastle 43, Manchester City 22 sarı kart gördü. Hakem Attwell bu sezon 11 maçta 53 sarı çıkardı. Newcastle'ın sağ beki Livramento yok, Dedic şüpheli, Doku'nun karşısına orta sahadan devşirme Miley çıkabilir. Miley'nin bu sezon üç sarısı var.",
+    "bahis_yorumu": "Yarının altı önerisi içinde Agent'ın en rahat alacağı bu. İki çekince var: Burn, González ve Ramsey dört sarıda, bir kart daha ceza demek, frene basabilirler. Attwell ağustosta Newcastle'ın Liverpool maçında sekiz kartı iki takıma eşit böldü.",
+    "yazildi": "2026-12-25T11:37+03:00"
+   },
+   "my2wiemgvdrf": {
+    "mac": "Aston Villa - Leeds United",
+    "secim": "Var",
+    "oran": 1.53,
+    "etiket": "önermezdi",
+    "mac_yorumu": "İki takım da orta sahada eksik. Villa'da João Gomes cezalı, Onana ve Goretzka sakat. Leeds'te ligde her dakika oynayan kaptan Ampadu cezalı, sol bek Gudmundsson şüpheli. Yine de Leeds 16 maçta 12 gol yedi, 7 maçta kalesini kapattı. Villa kontrollü oynar, tempo yüksek olmaz.",
+    "bahis_yorumu": "Leeds'in golcüsü Calvert-Lewin 10 lig golünün yalnız birini deplasmanda attı. Leeds son iki deplasmanında, City ve Liverpool karşısında gol bulamadı. Villa'nın evindeki son üç maçta iki taraf da gol attı ama Agent bu orana girmezdi.",
+    "yazildi": "2026-12-25T16:24+03:00"
+   },
+   "my2wij23z8bd": {
+    "mac": "Tottenham - Bournemouth",
+    "secim": "1",
+    "oran": 2.04,
+    "etiket": "çekinceli",
+    "mac_yorumu": "Bournemouth 11 maçlık galibiyet serisinden sonra altı maçtır kazanamıyor, son beş maçında 14 gol yedi. Öne geçtiği maçlarda 11 puan bıraktı, bu alanda ligin en kötüsü. Tottenham da dört lig maçıdır kazanamıyor. Savio, Simons, Odobert ve Mudryk yok, Williams-Barnett dönüyor.",
+    "bahis_yorumu": "Bournemouth'un düşüşü gerçek, Agent yönü mantıklı buluyor. Çekince ev sahibinde: Tottenham son dört maçında üç gol attı, en golcüsü Maddison dört golde. Bournemouth neredeyse tam kadro geliyor ve 22 lig golünün 12'sini deplasmanda attı.",
+    "yazildi": "2026-12-25T16:24+03:00"
+   },
+   "my3avy0v1830": {
+    "mac": "Ipswich Town - Brentford",
+    "secim": "2 ve Üst",
+    "oran": 1.72,
+    "etiket": "çekinceli",
+    "mac_yorumu": "Ipswich pazar günü O'Neil'i gönderdi, takımı geçici olarak Sone Aluko yönetiyor. Bu sezon ligde kalesini hiç kapatamadı, son dört maçını kaybetti, sol bek Leif Davis hasta. Brentford'da ise kaleci Kelleher kırmızı karttan cezalı, yerine Valdimarsson geçiyor.",
+    "bahis_yorumu": "Agent yönü doğru buluyor: Brentford son iki deplasmanını 4-0 ve 2-0 kazandı. Çekince şu: Brentford yedi deplasmanın dördünden beraberlikle döndü, yeni hocanın Ipswich'i nasıl dizeceğini de kimse bilmiyor.",
+    "yazildi": "2026-12-25T21:24+03:00"
+   },
+   "my3at3xo998t": {
+    "mac": "Hull City - Liverpool",
+    "secim": "Üst",
+    "oran": 1.36,
+    "etiket": "çekinceli",
+    "mac_yorumu": "Hull evinde yenilmedi, sekiz maçın yedisinde gol buldu. Ama yedi gollü McBurnie uyluğundan sakat ve son sekiz iç saha golünün altısı onundu. Liverpool'da Araujo cezalı. Van Dijk dört maçtır yok, Iraola dönüşüne yakın olduğunu söylüyor.",
+    "bahis_yorumu": "Liverpool yedi lig deplasmanının beşinde gol yedi, savunmanın göbeği de eksik. Agent yönü mantıklı buluyor ama McBurnie'siz Hull'ın golü kimden bulacağı belli değil. Van Dijk ilk on birde çıkarsa bu bahis epey zayıflar.",
+    "yazildi": "2026-12-25T21:24+03:00"
+   },
+   "my3aq19mznrl": {
+    "mac": "Newcastle United - Manchester City",
+    "secim": "Üst",
+    "oran": 1.38,
+    "etiket": "çekinceli",
+    "mac_yorumu": "Newcastle'da stoperler Burn ve Botman son maçta sakatlandı, Burn'ün oynaması şüpheli. Önde Barnes kasım arasından beri altı gol attı, Wissa cezalı. City'de Maresca, son beş lig maçında da gol atan Haaland'ı dinlendirmeyi düşündüğünü söyledi.",
+    "bahis_yorumu": "City'nin yedi lig deplasmanının beşi en az üç golle bitti. Newcastle'ın evi ise iki uçlu: beş maç en az üç gollü, üçü 0-1. Newcastle son beş lig maçında yalnız üç gol yedi. Haaland yedek başlarsa Agent bu orana girmezdi.",
+    "yazildi": "2026-12-25T21:24+03:00"
+   },
+   "my44u7i1xgrx": {
+    "mac": "Premier Lig - 17. Hafta (10 Maç)",
+    "secim": "Deplasman Toplam Gol 19+",
+    "oran": 1.89,
+    "etiket": "önermezdi",
+    "mac_yorumu": "Bu sezon oynanan 16 haftanın yalnız ikisinde deplasman takımları toplam 19 gole çıktı, daha yukarısı hiç olmadı. Listedeki Brighton son üç lig deplasmanında hiç gol atamadı. Asıl gol umudu yarın: Arsenal 38 gol yiyen Palace'a, Chelsea de 34 gol yiyen Coventry'ye gidiyor.",
+    "bahis_yorumu": "Hafta başına ortalama 12-13 deplasman golü geliyor, 19 için neredeyse her maçta dışarıdaki takımın iki gol bulması gerekiyor. City de dışarıda dört maçtır kazanamıyor. Agent bu orandan girmezdi.",
+    "yazildi": "2026-12-26T11:42+03:00"
+   },
+   "my44sa6m2ib8": {
+    "mac": "Aston Villa - Leeds United",
+    "secim": "Üst",
+    "oran": 1.61,
+    "etiket": "çekinceli",
+    "mac_yorumu": "Villa son beş maçında 14 gol attı ama evinde sekiz lig maçının yalnız ikisini kazandı. Leeds dışarıda başka takım: son beş lig deplasmanının dördünde gol atamadı, Calvert-Lewin'in on golünün yalnız biri deplasmanda. İki takımın orta sahası da eksik.",
+    "bahis_yorumu": "Villa'nın evindeki sekiz lig maçının beşi en az üç gol gördü, Leeds deplasmanlarında bu yalnız iki kez oldu. Bahsin yükü Villa'nın hücumunda. Villa orta sahasında Gomes, Onana ve Goretzka'nın yokluğu oyunu açabilir, Agent yine de temkinli.",
+    "yazildi": "2026-12-26T11:42+03:00"
+   },
+   "my3oacxmi7wa": {
+    "mac": "Aston Villa - Leeds United",
+    "secim": "Toplam 6+",
+    "oran": 1.43,
+    "etiket": "çekinceli",
+    "mac_yorumu": "Leeds'in orta sahasında kaptan Ampadu cezalı, Stach çok şüpheli. Villa'da Gomes cezalı, Onana ve Goretzka sakat. Merkez iki tarafta da zayıf, bu kalelere daha çok şut gelmesi demek. Villa maç başına 14, Leeds 12 şut çekiyor.",
+    "bahis_yorumu": "Trafford maç başına 3,2, Suzuki 3,1 kurtarış yapıyor, ikisinin toplamı eşiğin hemen üstünde. Trafford'un yükü artabilir ama Leeds deplasmanda az gol pozisyonu buluyor, Suzuki tarafı kısır kalabilir. Bu oran için pay dar.",
+    "yazildi": "2026-12-26T11:42+03:00"
+   },
+   "my3nyrrw56l2": {
+    "mac": "Premier Lig - 17. Hafta (10 Maç)",
+    "secim": "Berabere Bitecek Maç Sayısı 3+",
+    "oran": 1.75,
+    "etiket": "çekinceli",
+    "mac_yorumu": "Bu sezon 16 haftanın onunda en az üç beraberlik çıktı. Bugünün adayları güçlü: Hull evindeki sekiz maçın beşini, Villa sekizin dördünü berabere bitirdi. Tottenham evindeki son iki maçında 1-1'de kaldı.",
+    "bahis_yorumu": "Yön mantıklı, sezonun gidişi bahsi destekliyor. Zorluğu, haftanın yarınki üç maçından ikisinde Arsenal ve Chelsea'nin açık favori olması. Yük bugünkü yedi maça biniyor, en az iki beraberliğin bugün gelmesi gerekebilir.",
+    "yazildi": "2026-12-26T11:42+03:00"
+   },
+   "my3ojdwpyfck": {
+    "mac": "Tottenham - Bournemouth",
+    "secim": "0",
+    "oran": 3.16,
+    "etiket": "çekinceli",
+    "mac_yorumu": "İki takım da dört lig maçıdır kazanamıyor. Bournemouth öne geçtiği maçlarda 11 puan bıraktı, ligin en kötüsü: geçen hafta Coventry 89. dakikada yakaladı. Tottenham evindeki son iki maçta Fulham ve Arsenal ile 1-1 kaldı, Savio ve Simons yok.",
+    "bahis_yorumu": "Bournemouth'un önde başlayıp skoru koruyamama huyu beraberliğe en uygun hikaye. Karşısında tek bir veri duruyor: Bournemouth yedi lig deplasmanının yalnız birini berabere bitirdi. Sürpriz bandında savunulabilir bir seçim.",
+    "yazildi": "2026-12-26T11:42+03:00"
+   },
+   "my3oaevq4lwm": {
+    "mac": "Fulham - Brighton",
+    "secim": "Üst",
+    "oran": 1.65,
+    "etiket": "önermezdi",
+    "mac_yorumu": "Brighton'ın 32 lig golünün yalnız 11'i deplasmanda geldi, beşi de tek maçta, Coventry'de. Son üç lig deplasmanında hiç gol atamadı. Mitoma, Ferguson ve Tzimas sakat. Fulham'da ise sol bek Robinson ve orta saha Charles cezalı.",
+    "bahis_yorumu": "Agent bu maçta tam ters taraftan gidiyor: Brighton sekiz deplasmanın beşinde bir golü geçemedi. Ipswich'e atılan dört golün kahramanı Gomez'in sekiz gol katkısının hepsi evinde. Bahsi ayakta tutan, Fulham'ın son iki maçta beş gol yemesi.",
+    "yazildi": "2026-12-26T11:42+03:00"
+   },
+   "my4516ogcopx": {
+    "mac": "Hull City - Liverpool",
+    "secim": "Konstantinos Tzolakis 4+",
+    "oran": 1.5,
+    "etiket": "önerirdi",
+    "mac_yorumu": "Tzolakis bu sezon 16 maçta 68 kurtarış yaptı, Brighton karşısında tek maçta yediye çıktı. Hull'da üç sol bek sakat, sağ bek kaptan Coyle da yok, Liverpool'un kanatlarına alan açılabilir. Liverpool maç başına 16 şut çekiyor.",
+    "bahis_yorumu": "Kalecinin ortalaması 4,25, yani eşik kendi olağan maçının altında. Dikkat edilecek yer Liverpool'un isabeti: maç başına beş isabetli şut buluyor, ikisi gol olursa sayı yetmeyebilir. Agent yine de bu tarafta olurdu.",
+    "yazildi": "2026-12-26T11:42+03:00"
+   },
+   "my44l5jdymua": {
+    "mac": "Hull City - Liverpool",
+    "secim": "Üst",
+    "oran": 2.79,
+    "etiket": "çekinceli",
+    "mac_yorumu": "Hull evindeki sekiz lig maçının beşinde en az iki gol attı ve bu sezon burada hiç kaybetmedi. Liverpool'da stoper Araujo cezalı, Van Dijk dört maçtır yok. Hull'un derdi önde: en golcü oyuncusu McBurnie en az üç hafta daha sahalardan uzak.",
+    "bahis_yorumu": "Sürpriz bandı için dayanağı olan bir seçim, Agent da bu maçta Hull'un kaybetmeyeceğini öneriyor. İki gol için McBurnie'nin yokluğu ağır. Liverpool yedi lig deplasmanının yalnız ikisinde iki gol ya da daha çoğunu yedi.",
+    "yazildi": "2026-12-26T11:42+03:00"
+   },
+   "my45aj08uqq1": {
+    "mac": "Newcastle United - Manchester City",
+    "secim": "Erling Haaland",
+    "oran": 3.31,
+    "etiket": "çekinceli",
+    "mac_yorumu": "Haaland son beş lig maçının hepsinde gol attı. Newcastle'ın hava toplarındaki en güçlü ismi kaptan Burn ayak bileğinden şüpheli, Botman da Brentford maçından darbeyle çıktı. Maresca ise Haaland'ı bu yoğun dönemde bir maç dinlendireceğini söyledi.",
+    "bahis_yorumu": "Bu sezon ligde 16 maçta beş kafa golü var, yani tür olarak tesadüf değil. Burn oynamazsa bahis güçlenir. Kadroyu görmeden girmek riskli: Haaland'ın hangi maçta dinleneceği belli değil.",
+    "yazildi": "2026-12-26T11:42+03:00"
+   },
+   "my3og0rok015": {
+    "mac": "Newcastle United - Manchester City",
+    "secim": "Üst",
+    "oran": 1.53,
+    "etiket": "çekinceli",
+    "mac_yorumu": "Newcastle'da Burn şüpheli, Livramento sakat, Dedic ve Botman soru işareti: savunma dörtlüsü baştan kurulabilir. City ise dışarıda bütün kulvarlarda dört maçtır kazanamıyor. Newcastle son beş lig maçında yalnız üç gol yedi.",
+    "bahis_yorumu": "City'nin yedi lig deplasmanının yalnız üçünde ilk yarıda golü var, reaksiyon beklentisini rakam desteklemiyor. Diğer yanda Newcastle evindeki sekiz maçın dördünde devreye gol yiyerek girdi. Burn oynamazsa Agent bu bahse ısınır.",
+    "yazildi": "2026-12-26T11:42+03:00"
+   },
+   "my4ek930b9q1": {
+    "mac": "Coventry - Chelsea",
+    "secim": "2",
+    "oran": 1.49,
+    "etiket": "önermezdi",
+    "mac_yorumu": "Chelsea'nin 16 lig maçının 14'ünde başlayan stoper Colwill cezalı, yerine geçecek Lacroix ekim sonundan beri oynamadı, Fofana da kasım sonundan beri. Coventry evinde hiç berabere kalmadı: dört galibiyet, dört yenilgi. Bu dört yenilginin hiçbirinde gol atamadı.",
+    "bahis_yorumu": "Chelsea yedi lig deplasmanının yalnız ikisini kazandı, son galibiyeti ekimde Everton'da. Coventry'nin Awoniyi ve Wright'sız hücumu Chelsea'nin işini kolaylaştırıyor ama dışarıdaki bu karne ve bozulan savunma bu orana değmiyor. Agent uzak dururdu.",
+    "yazildi": "2026-12-26T16:24+03:00"
+   },
+   "my4ekzp91dl3": {
+    "mac": "Manchester United - Nottingham Forest",
+    "secim": "Var",
+    "oran": 1.39,
+    "etiket": "çekinceli",
+    "mac_yorumu": "United bu sezon ligde gol yemediği tek maç yok, stoperde Yoro sakat, De Ligt ve Martinez şüpheli. Forest sekiz deplasmanın altısında hem attı hem yedi. Delap son iki maçında gol buldu, savunmanın lideri Murillo cezadan dönüyor.",
+    "bahis_yorumu": "Forest'ın golü bahsin sağlam tarafı. Zayıf taraf United'ın hücumu: evindeki yedi maçın üçünde gol atamadı, Sesko yok, Mbeumo Arsenal maçından oyundan alınarak çıktı. Yön mantıklı, oran bu riske göre kısa.",
+    "yazildi": "2026-12-26T16:24+03:00"
+   },
+   "my4ejcnp6gre": {
+    "mac": "Crystal Palace - Arsenal",
+    "secim": "2 ve Alt",
+    "oran": 1.61,
+    "etiket": "çekinceli",
+    "mac_yorumu": "Palace'ın en golcü ismi Mateta arka adalesinden sakat, kanatta Chilwell de yok, Strand Larsen bileğinden şüpheli. Palace evindeki yedi maçın hepsinde gol yedi, beşini kaybetti. Arsenal'de tek eksik Saka, Zubimendi dönüyor.",
+    "bahis_yorumu": "Alt tarafı sağlam: Arsenal'in sekiz lig deplasmanının hiçbiri beş gole çıkmadı. Pürüz galibiyette, Arsenal dışarıdaki son üç lig maçında berabere kaldı ve üçünde de gol yedi. Mateta'nın yokluğu bu tabloyu Arsenal'e çeviriyor, Agent küçük tutardı.",
+    "yazildi": "2026-12-26T16:24+03:00"
+   }
+  },
+  "karne": {
+   "guncelleme": "2026-12-26T21:23+03:00",
+   "baslangic": "2026-07-20",
+   "bantlar": "Banko 1,60 altı · Plase 1,60-2,25 · Sürpriz 2,26 ve üstü",
+   "satirlar": [
+    {
+     "ad": "Burak",
+     "kapanan": 271,
+     "tuttu": 161,
+     "isabet": 59.4,
+     "acik": 3,
+     "sonucsuz": 3,
+     "oneri": 277,
+     "kupon": 163,
+     "siniflar": {
+      "BANKO": {
+       "kapanan": 171,
+       "tuttu": 115,
+       "isabet": 67.3
+      },
+      "PLASE": {
+       "kapanan": 75,
+       "tuttu": 38,
+       "isabet": 50.7
+      },
+      "SÜRPRİZ": {
+       "kapanan": 25,
+       "tuttu": 8,
+       "isabet": 32.0
+      }
+     }
+    },
+    {
+     "ad": "Caner",
+     "kapanan": 275,
+     "tuttu": 156,
+     "isabet": 56.7,
+     "acik": 5,
+     "sonucsuz": 4,
+     "oneri": 284,
+     "kupon": 153,
+     "siniflar": {
+      "BANKO": {
+       "kapanan": 145,
+       "tuttu": 95,
+       "isabet": 65.5
+      },
+      "PLASE": {
+       "kapanan": 82,
+       "tuttu": 48,
+       "isabet": 58.5
+      },
+      "SÜRPRİZ": {
+       "kapanan": 48,
+       "tuttu": 13,
+       "isabet": 27.1
+      }
+     }
+    },
+    {
+     "ad": "Engin",
+     "kapanan": 271,
+     "tuttu": 132,
+     "isabet": 48.7,
+     "acik": 1,
+     "sonucsuz": 8,
+     "oneri": 280,
+     "kupon": 119,
+     "siniflar": {
+      "BANKO": {
+       "kapanan": 118,
+       "tuttu": 76,
+       "isabet": 64.4
+      },
+      "PLASE": {
+       "kapanan": 88,
+       "tuttu": 41,
+       "isabet": 46.6
+      },
+      "SÜRPRİZ": {
+       "kapanan": 65,
+       "tuttu": 15,
+       "isabet": 23.1
+      }
+     }
+    },
+    {
+     "ad": "Can",
+     "kapanan": 124,
+     "tuttu": 57,
+     "isabet": 46.0,
+     "acik": 0,
+     "sonucsuz": 1,
+     "oneri": 125,
+     "kupon": 57,
+     "siniflar": {
+      "BANKO": {
+       "kapanan": 51,
+       "tuttu": 31,
+       "isabet": 60.8
+      },
+      "PLASE": {
+       "kapanan": 40,
+       "tuttu": 17,
+       "isabet": 42.5
+      },
+      "SÜRPRİZ": {
+       "kapanan": 33,
+       "tuttu": 9,
+       "isabet": 27.3
+      }
+     }
+    },
+    {
+     "ad": "Onur",
+     "kapanan": 99,
+     "tuttu": 44,
+     "isabet": 44.4,
+     "acik": 0,
+     "sonucsuz": 1,
+     "oneri": 100,
+     "kupon": 38,
+     "siniflar": {
+      "BANKO": {
+       "kapanan": 39,
+       "tuttu": 24,
+       "isabet": 61.5
+      },
+      "PLASE": {
+       "kapanan": 46,
+       "tuttu": 18,
+       "isabet": 39.1
+      },
+      "SÜRPRİZ": {
+       "kapanan": 14,
+       "tuttu": 2,
+       "isabet": 14.3
+      }
+     }
+    },
+    {
+     "ad": "Gurur",
+     "kapanan": 133,
+     "tuttu": 53,
+     "isabet": 39.8,
+     "acik": 2,
+     "sonucsuz": 5,
+     "oneri": 140,
+     "kupon": 68,
+     "siniflar": {
+      "BANKO": {
+       "kapanan": 40,
+       "tuttu": 25,
+       "isabet": 62.5
+      },
+      "PLASE": {
+       "kapanan": 50,
+       "tuttu": 19,
+       "isabet": 38.0
+      },
+      "SÜRPRİZ": {
+       "kapanan": 43,
+       "tuttu": 9,
+       "isabet": 20.9
+      }
+     }
+    }
+   ],
+   "not": "20 Temmuz 2026'dan beri. Sonucu bulunamayan öneri sayılmaz.",
+   "kupon_disi": [
+    {
+     "ad": "Burak",
+     "kapanan": 110,
+     "tuttu": 73,
+     "isabet": 66.4,
+     "acik": 2,
+     "sonucsuz": 2,
+     "oneri": 114,
+     "kupon": 0,
+     "siniflar": {
+      "BANKO": {
+       "kapanan": 70,
+       "tuttu": 51,
+       "isabet": 72.9
+      },
+      "PLASE": {
+       "kapanan": 30,
+       "tuttu": 17,
+       "isabet": 56.7
+      },
+      "SÜRPRİZ": {
+       "kapanan": 10,
+       "tuttu": 5,
+       "isabet": 50.0
+      }
+     }
+    },
+    {
+     "ad": "Can",
+     "kapanan": 67,
+     "tuttu": 37,
+     "isabet": 55.2,
+     "acik": 0,
+     "sonucsuz": 1,
+     "oneri": 68,
+     "kupon": 0,
+     "siniflar": {
+      "BANKO": {
+       "kapanan": 30,
+       "tuttu": 23,
+       "isabet": 76.7
+      },
+      "PLASE": {
+       "kapanan": 21,
+       "tuttu": 8,
+       "isabet": 38.1
+      },
+      "SÜRPRİZ": {
+       "kapanan": 16,
+       "tuttu": 6,
+       "isabet": 37.5
+      }
+     }
+    },
+    {
+     "ad": "Engin",
+     "kapanan": 153,
+     "tuttu": 80,
+     "isabet": 52.3,
+     "acik": 1,
+     "sonucsuz": 7,
+     "oneri": 161,
+     "kupon": 0,
+     "siniflar": {
+      "BANKO": {
+       "kapanan": 70,
+       "tuttu": 48,
+       "isabet": 68.6
+      },
+      "PLASE": {
+       "kapanan": 46,
+       "tuttu": 20,
+       "isabet": 43.5
+      },
+      "SÜRPRİZ": {
+       "kapanan": 37,
+       "tuttu": 12,
+       "isabet": 32.4
+      }
+     }
+    },
+    {
+     "ad": "Caner",
+     "kapanan": 123,
+     "tuttu": 64,
+     "isabet": 52.0,
+     "acik": 4,
+     "sonucsuz": 4,
+     "oneri": 131,
+     "kupon": 0,
+     "siniflar": {
+      "BANKO": {
+       "kapanan": 59,
+       "tuttu": 38,
+       "isabet": 64.4
+      },
+      "PLASE": {
+       "kapanan": 42,
+       "tuttu": 21,
+       "isabet": 50.0
+      },
+      "SÜRPRİZ": {
+       "kapanan": 22,
+       "tuttu": 5,
+       "isabet": 22.7
+      }
+     }
+    },
+    {
+     "ad": "Onur",
+     "kapanan": 61,
+     "tuttu": 28,
+     "isabet": 45.9,
+     "acik": 0,
+     "sonucsuz": 1,
+     "oneri": 62,
+     "kupon": 0,
+     "siniflar": {
+      "BANKO": {
+       "kapanan": 21,
+       "tuttu": 13,
+       "isabet": 61.9
+      },
+      "PLASE": {
+       "kapanan": 30,
+       "tuttu": 13,
+       "isabet": 43.3
+      },
+      "SÜRPRİZ": {
+       "kapanan": 10,
+       "tuttu": 2,
+       "isabet": 20.0
+      }
+     }
+    },
+    {
+     "ad": "Gurur",
+     "kapanan": 68,
+     "tuttu": 27,
+     "isabet": 39.7,
+     "acik": 1,
+     "sonucsuz": 3,
+     "oneri": 72,
+     "kupon": 0,
+     "siniflar": {
+      "BANKO": {
+       "kapanan": 18,
+       "tuttu": 14,
+       "isabet": 77.8
+      },
+      "PLASE": {
+       "kapanan": 28,
+       "tuttu": 9,
+       "isabet": 32.1
+      },
+      "SÜRPRİZ": {
+       "kapanan": 22,
+       "tuttu": 4,
+       "isabet": 18.2
+      }
+     }
+    }
+   ]
+  }
+ },
+ "hareket_tablo": {
+  "esik": 7.0,
+  "saatler": [
+   "11:33",
+   "13:22",
+   "16:22",
+   "19:22",
+   "21:22"
+  ],
+  "son": "21:22",
+  "son_etiket": "21:22",
+  "limit": 15,
+  "kickoff_son": null,
+  "tablo_filtresi": "Tablolar oranı en az %7 değişen seçimleri gösterir; öneri eşiği puandır.",
+  "aciklama": "Öneri eşiği 5 puan; puanın daha büyük olması daha güçlü sinyal olduğunu göstermedi (2 Kas 2026 ölçümü). Puan, bahsin kazanma ihtimalinin açılıştan bu yana kaç puan arttığıdır; iddaa'nın kâr payı çıkarılarak hesaplanır (ör. ihtimal %50'den %57'ye çıktıysa +7 puan).",
+  "dusen_toplam": 0,
+  "yukselen_toplam": 4,
+  "dusenler": [],
+  "yukselenler": [
+   {
+    "mac": "Standard Liege - Union Saint Gilloise",
+    "kickoff": "22:45",
+    "secim": "Ev sahibi",
+    "acilis": "5.28",
+    "simdi": "6.07",
+    "degisim": 15.0,
+    "puan": -2.12,
+    "zirve": 15.0,
+    "zirve_saat": "19:22",
+    "zirve_ayri": false,
+    "sinif": "SÜRPRİZ",
+    "durum": "SABİT"
+   },
+   {
+    "mac": "Standard Liege - Union Saint Gilloise",
+    "kickoff": "22:45",
+    "secim": "İY Ev",
+    "acilis": "5.37",
+    "simdi": "5.92",
+    "degisim": 10.2,
+    "puan": -1.42,
+    "zirve": 11.0,
+    "zirve_saat": "19:22",
+    "zirve_ayri": true,
+    "sinif": "SÜRPRİZ",
+    "durum": "YAVAŞLADI"
+   },
+   {
+    "mac": "Standard Liege - Union Saint Gilloise",
+    "kickoff": "22:45",
+    "secim": "ÇŞ 1X",
+    "acilis": "2.23",
+    "simdi": "2.44",
+    "degisim": 9.4,
+    "puan": -1.47,
+    "zirve": 9.4,
+    "zirve_saat": "19:22",
+    "zirve_ayri": false,
+    "sinif": "SÜRPRİZ",
+    "durum": "SABİT"
+   },
+   {
+    "mac": "Standard Liege - Union Saint Gilloise",
+    "kickoff": "22:45",
+    "secim": "Ev Üst 1.5",
+    "acilis": "3.41",
+    "simdi": "3.73",
+    "degisim": 9.4,
+    "puan": -2.12,
+    "zirve": 11.7,
+    "zirve_saat": "19:22",
+    "zirve_ayri": true,
+    "sinif": "SÜRPRİZ",
+    "durum": "YAVAŞLADI"
+   }
+  ],
+  "aday_esigi_puan": 5.0,
+  "adaylar": []
+ },
+ "pencere": {
+  "tur": "21:15",
+  "kickoff_son": null,
+  "metin": "Pencere: kalan tüm maçlar"
+ },
+ "ortak": [],
+ "datagaffer_100": {
+  "kaldirildi": true,
+  "kayitlar": [],
+  "okunan_takim": 0
+ }
+}
