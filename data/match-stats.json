@@ -1,0 +1,145 @@
+{
+  "3420677": {
+    "ok": true,
+    "updatedAt": "2027-01-01T13:27:23.894Z",
+    "home": {
+      "name": "Leeds United",
+      "form": [
+        {
+          "res": "W",
+          "score": "0-5",
+          "opp": "Hull City AFC"
+        },
+        {
+          "res": "L",
+          "score": "2-0",
+          "opp": "Aston Villa FC"
+        }
+      ],
+      "gfTot": 5,
+      "gaTot": 2,
+      "gfAvg": "2.5",
+      "gaAvg": "1.0",
+      "missing": []
+    },
+    "away": {
+      "name": "Everton",
+      "form": [
+        {
+          "res": "D",
+          "score": "0-0",
+          "opp": "Manchester City FC"
+        },
+        {
+          "res": "L",
+          "score": "0-2",
+          "opp": "Sunderland AFC"
+        },
+        {
+          "res": "L",
+          "score": "2-1",
+          "opp": "Nottingham Forest FC"
+        },
+        {
+          "res": "L",
+          "score": "2-1",
+          "opp": "Brighton Hove Albion FC"
+        },
+        {
+          "res": "D",
+          "score": "2-2",
+          "opp": "Fulham FC"
+        }
+      ],
+      "gfTot": 4,
+      "gaTot": 8,
+      "gfAvg": "0.8",
+      "gaAvg": "1.6",
+      "missing": []
+    },
+    "league": "İngiltere Premier Lig"
+  },
+  "3505014": {
+    "ok": true,
+    "updatedAt": "2027-01-01T13:27:24.239Z",
+    "home": {
+      "name": "Premier Lig",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "away": {
+      "name": "19. Hafta (10 Maç)",
+      "form": [],
+      "gfTot": 0,
+      "gaTot": 0,
+      "gfAvg": "0.0",
+      "gaAvg": "0.0",
+      "missing": []
+    },
+    "league": "İngiltere Premier Lig Haftalık Bahisler"
+  },
+  "3510821": {
+    "ok": true,
+    "updatedAt": "2027-01-01T13:27:24.414Z",
+    "home": {
+      "name": "Leeds United",
+      "form": [
+        {
+          "res": "W",
+          "score": "0-5",
+          "opp": "Hull City AFC"
+        },
+        {
+          "res": "L",
+          "score": "2-0",
+          "opp": "Aston Villa FC"
+        }
+      ],
+      "gfTot": 5,
+      "gaTot": 2,
+      "gfAvg": "2.5",
+      "gaAvg": "1.0",
+      "missing": []
+    },
+    "away": {
+      "name": "Everton",
+      "form": [
+        {
+          "res": "D",
+          "score": "0-0",
+          "opp": "Manchester City FC"
+        },
+        {
+          "res": "L",
+          "score": "0-2",
+          "opp": "Sunderland AFC"
+        },
+        {
+          "res": "L",
+          "score": "2-1",
+          "opp": "Nottingham Forest FC"
+        },
+        {
+          "res": "L",
+          "score": "2-1",
+          "opp": "Brighton Hove Albion FC"
+        },
+        {
+          "res": "D",
+          "score": "2-2",
+          "opp": "Fulham FC"
+        }
+      ],
+      "gfTot": 4,
+      "gaTot": 8,
+      "gfAvg": "0.8",
+      "gaAvg": "1.6",
+      "missing": []
+    },
+    "league": "İngiltere Premier Lig"
+  }
+}
